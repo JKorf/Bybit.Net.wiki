@@ -1,0 +1,37 @@
+## BybitClientInversePerpetualAccount (BybitClientInversePerpetual.Account)  
+*Ac*  
+  
+<details>
+<summary>**GetApiKeyInfoAsync**</summary>  
+```C#  
+Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync(long? receiveWindow = null, CancellationToken ct = default);  
+```  
+|Parameter|Description|
+|---|---|
+|`receiveWindow`||
+|`ct`||
+
+*1*  
+
+</details>
+***
+<details>
+<summary>**GetWithdrawalHistoryAsync**</summary>  
+```C#  
+Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync(string? asset = null, DateTime? startTime = null, DateTime? endTime = null, WithdrawStatus? status = null, int? pageSize = null, int? page = null, long? receiveWindow = null, CancellationToken ct = default);  
+```  
+|Parameter|Description|
+|---|---|
+|`asset`||
+|`startTime`||
+|`endTime`||
+|`status`||
+|`pageSize`||
+|`page`||
+|`receiveWindow`||
+|`ct`||
+
+*7*  
+
+</details>
+***
