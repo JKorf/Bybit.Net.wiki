@@ -1,6 +1,7 @@
-#### BybitClientInversePerpetualTrading (BybitClientInversePerpetual.Trading)  
+### BybitClientInversePerpetualTrading (BybitClientInversePerpetual.Trading)  
 *Trad*  
   
+***
 <details>
 <summary>
 <b>PlaceOrderAsync</b>
@@ -33,5 +34,3 @@ Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, O
 
 </p>
 </details>
-
-***

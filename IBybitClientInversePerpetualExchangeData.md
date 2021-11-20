@@ -1,6 +1,7 @@
-#### BybitClientInversePerpetualExchangeData (BybitClientInversePerpetual.ExchangeData)  
+### BybitClientInversePerpetualExchangeData (BybitClientInversePerpetual.ExchangeData)  
 *ex*  
   
+***
 <details>
 <summary>
 <b>GetTradeHistoryAsync</b>
@@ -23,5 +24,3 @@ Task<WebCallResult<IEnumerable<BybitTrade>>> GetTradeHistoryAsync(string symbol,
 
 </p>
 </details>
-
-***

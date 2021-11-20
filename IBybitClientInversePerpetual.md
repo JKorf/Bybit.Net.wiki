@@ -1,12 +1,12 @@
-#### BybitClientInversePerpetual  
+### BybitClientInversePerpetual  
 *Client*  
   
-**[IBybitClientInversePerpetualAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualAccount) Account { get; }**  
+***
 *Account*  
+**[IBybitClientInversePerpetualAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualAccount) Account { get; }**  
 ***
-**[IBybitClientInversePerpetualExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualExchangeData) ExchangeData { get; }**  
 *Exc*  
+**[IBybitClientInversePerpetualExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualExchangeData) ExchangeData { get; }**  
 ***
-**[IBybitClientInversePerpetualTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualTrading) Trading { get; }**  
 *Tra*  
-***
+**[IBybitClientInversePerpetualTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualTrading) Trading { get; }**  
