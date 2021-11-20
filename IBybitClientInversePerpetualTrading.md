@@ -26,6 +26,6 @@ Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, O
 
 *7*  
 
+</p></details>  
 
-</p></details>
 ***

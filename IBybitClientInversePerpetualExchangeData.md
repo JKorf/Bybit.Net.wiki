@@ -16,6 +16,6 @@ Task<WebCallResult<IEnumerable<BybitTrade>>> GetTradeHistoryAsync(string symbol,
 
 *13*  
 
+</p></details>  
 
-</p></details>
 ***
