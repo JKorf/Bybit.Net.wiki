@@ -4,7 +4,7 @@
 <details><summary>**GetApiKeyInfoAsync**</summary><p>  
 
 `Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync(long? receiveWindow = null, CancellationToken ct = default);`  
----  
+
 |Parameter|Description|
 |---|---|
 |`receiveWindow`||
@@ -18,7 +18,7 @@
 <details><summary>**GetWithdrawalHistoryAsync**</summary><p>  
 
 `Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync(string? asset = null, DateTime? startTime = null, DateTime? endTime = null, WithdrawStatus? status = null, int? pageSize = null, int? page = null, long? receiveWindow = null, CancellationToken ct = default);`  
----  
+
 |Parameter|Description|
 |---|---|
 |`asset`||
