@@ -1,9 +1,15 @@
 ## BybitClientInversePerpetualTrading (BybitClientInversePerpetual.Trading)  
 *Trad*  
   
-<details><summary>#### PlaceOrderAsync</summary><p>  
+<details>
+<summary>
+#### PlaceOrderAsync
+</summary>
+<p>
 
-```C#Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, OrderType type, decimal quantity, TimeInForce timeInForce, decimal? price = null, bool? closeOnTrigger = null, string? clientOrderId = null, decimal? takeProfitPrice = null, decimal? stopLossPrice = null, TriggerType? takeProfitTriggerType = null, TriggerType? stopLossTriggerType = null, bool? reduceOnly = null, long? receiveWindow = null, CancellationToken ct = default);```  
+```C#  
+Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, OrderType type, decimal quantity, TimeInForce timeInForce, decimal? price = null, bool? closeOnTrigger = null, string? clientOrderId = null, decimal? takeProfitPrice = null, decimal? stopLossPrice = null, TriggerType? takeProfitTriggerType = null, TriggerType? stopLossTriggerType = null, bool? reduceOnly = null, long? receiveWindow = null, CancellationToken ct = default);  
+```  
 
 |Parameter|Description|
 |---|---|
@@ -25,6 +31,7 @@
 
 *7*  
 
-</p></details>  
+</p>
+</details>
 
 ***
