@@ -1,9 +1,9 @@
-## BybitClientInversePerpetualAccount (BybitClientInversePerpetual.Account)  
+#### BybitClientInversePerpetualAccount (BybitClientInversePerpetual.Account)  
 *Ac*  
   
 <details>
 <summary>
-#### GetApiKeyInfoAsync
+<b>GetApiKeyInfoAsync</b>
 </summary>
 <p>
 
@@ -24,7 +24,7 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync(long? recei
 ***
 <details>
 <summary>
-#### GetWithdrawalHistoryAsync
+<b>GetWithdrawalHistoryAsync</b>
 </summary>
 <p>
 

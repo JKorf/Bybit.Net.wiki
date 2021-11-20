@@ -1,9 +1,9 @@
-## BybitClientInversePerpetualTrading (BybitClientInversePerpetual.Trading)  
+#### BybitClientInversePerpetualTrading (BybitClientInversePerpetual.Trading)  
 *Trad*  
   
 <details>
 <summary>
-#### PlaceOrderAsync
+<b>PlaceOrderAsync</b>
 </summary>
 <p>
 
