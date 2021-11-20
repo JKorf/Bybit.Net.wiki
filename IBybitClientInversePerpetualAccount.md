@@ -14,6 +14,7 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync(long? recei
 *1*  
 
 </details>
+
 ***
 <details>
 <summary>**GetWithdrawalHistoryAsync**</summary>  
