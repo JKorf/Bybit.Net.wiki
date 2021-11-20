@@ -1,7 +1,9 @@
 ### BybitClientInversePerpetualExchangeData (BybitClientInversePerpetual.ExchangeData)  
 *ex*  
   
+
 ***
+
 <details>
 <summary>
 <b>GetTradeHistoryAsync</b>
