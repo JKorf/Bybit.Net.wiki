@@ -3,10 +3,10 @@
   
 ***
 *Endpoints related to account settings, info or actions*  
-**[IBybitClientInverseFuturesApiAccount](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InverseFuturesApi/IBybitClientInverseFuturesApiAccount) Account { get; }**  
+**[IBybitClientInverseFuturesApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiAccount) Account { get; }**  
 ***
 *Endpoints related to retrieving market and system data*  
-**[IBybitClientInverseFuturesApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InverseFuturesApi/IBybitClientInverseFuturesApiExchangeData) ExchangeData { get; }**  
+**[IBybitClientInverseFuturesApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiExchangeData) ExchangeData { get; }**  
 ***
 *Endpoints related to orders and trades*  
-**[IBybitClientInverseFuturesApiTrading](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InverseFuturesApi/IBybitClientInverseFuturesApiTrading) Trading { get; }**  
+**[IBybitClientInverseFuturesApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiTrading) Trading { get; }**  

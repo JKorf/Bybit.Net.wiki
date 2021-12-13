@@ -3,4 +3,4 @@
   
 ***
 *Endpoints related to asset transfer*  
-**[IBybitClientGeneralApiTransfer](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/GeneralApi/IBybitClientGeneralApiTransfer) Transfer { get; }**  
+**[IBybitClientGeneralApiTransfer](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApiTransfer) Transfer { get; }**  

@@ -3,10 +3,10 @@
   
 ***
 *Inverse perpetual streams*  
-**[IBybitSocketClientInversePerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InversePerpetualStreams/IBybitSocketClientInversePerpetualStreams) InversePerpetualStreams { get; }**  
+**[IBybitSocketClientInversePerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientInversePerpetualStreams) InversePerpetualStreams { get; }**  
 ***
 *Spot streams*  
-**[IBybitSocketClientSpotStreams](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/SpotStreams/IBybitSocketClientSpotStreams) SpotStreams { get; }**  
+**[IBybitSocketClientSpotStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientSpotStreams) SpotStreams { get; }**  
 ***
 *USD perpetual streams*  
-**[IBybitSocketClientUsdPerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/UsdPerpetualStreams/IBybitSocketClientUsdPerpetualStreams) UsdPerpetualStreams { get; }**  
+**[IBybitSocketClientUsdPerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientUsdPerpetualStreams) UsdPerpetualStreams { get; }**  

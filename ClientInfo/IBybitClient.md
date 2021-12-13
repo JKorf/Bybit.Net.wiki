@@ -3,16 +3,16 @@
   
 ***
 *General API endpoints*  
-**[IBybitClientGeneralApi](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/GeneralApi/IBybitClientGeneralApi) GeneralApi { get; }**  
+**[IBybitClientGeneralApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApi) GeneralApi { get; }**  
 ***
 *Inverse futures API endpoints*  
-**[IBybitClientInverseFuturesApi](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InverseFuturesApi/IBybitClientInverseFuturesApi) InverseFuturesApi { get; }**  
+**[IBybitClientInverseFuturesApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApi) InverseFuturesApi { get; }**  
 ***
 *Inverse perpetual API endpoints*  
-**[IBybitClientInversePerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/InversePerpetualApi/IBybitClientInversePerpetualApi) InversePerpetualApi { get; }**  
+**[IBybitClientInversePerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApi) InversePerpetualApi { get; }**  
 ***
 *Spot API endpoints*  
-**[IBybitClientSpotApi](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/SpotApi/IBybitClientSpotApi) SpotApi { get; }**  
+**[IBybitClientSpotApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApi) SpotApi { get; }**  
 ***
 *USD perpetual API endpoints*  
-**[IBybitClientUsdPerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/ClientInfo/UsdPerpetualApi/IBybitClientUsdPerpetualApi) UsdPerpetualApi { get; }**  
+**[IBybitClientUsdPerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApi) UsdPerpetualApi { get; }**  
