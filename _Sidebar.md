@@ -5,8 +5,11 @@
 GeneralApi
 </summary>
 <p>
+
 [IBybitClientGeneralApi](https://github.com/JKorf/Bybit.Net/wiki//IBybitClientGeneralApi)  
+
 [IBybitClientGeneralApiTransfer](https://github.com/JKorf/Bybit.Net/wiki//IBybitClientGeneralApiTransfer)  
+
 </p>
 </details>
 <details>
