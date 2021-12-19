@@ -141,8 +141,7 @@ await bybitSocketClient.SpotStreams.SubscribeToAccountUpdatesAsync(
 
 <Details>
 <Summary>
-
-*Usd perpetual API*
+<b>Usd perpetual API</b>
 
 </Summary>
 <BlockQuote>
@@ -218,8 +217,7 @@ await bybitSocketClient.UsdPerpetualStreams.SubscribeToPositionUpdatesAsync(
 
 <Details>
 <Summary>
-
-*Inverse futures API*  
+<b>Inverse futures API</b>
 
 </Summary>
 <BlockQuote>
@@ -287,8 +285,7 @@ The InverseFutures API has no specific streams. The InverseFutures and InversePe
 
 <Details>
 <Summary>
-
-*Inverse perpetual API*  
+<b>Inverse perpetual API</b>
 
 </Summary>
 <BlockQuote>
