@@ -45,7 +45,9 @@ Make sure to read the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoE
 
 <Details>
 <Summary>
+
 *Spot API*
+
 </Summary>
 <BlockQuote>
 
@@ -140,7 +142,9 @@ await bybitSocketClient.SpotStreams.SubscribeToAccountUpdatesAsync(
 
 <Details>
 <Summary>
+
 *Usd perpetual API*
+
 </Summary>
 <BlockQuote>
 
@@ -215,7 +219,9 @@ await bybitSocketClient.UsdPerpetualStreams.SubscribeToPositionUpdatesAsync(
 
 <Details>
 <Summary>
+
 *Inverse futures API*  
+
 </Summary>
 <BlockQuote>
 
@@ -282,7 +288,9 @@ The InverseFutures API has no specific streams. The InverseFutures and InversePe
 
 <Details>
 <Summary>
+
 *Inverse perpetual API*  
+
 </Summary>
 <BlockQuote>
 
