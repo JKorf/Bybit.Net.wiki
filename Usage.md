@@ -43,7 +43,11 @@ More info on the specific options can be found on the [CryptoExchange.Net wiki](
 ## Usage
 Make sure to read the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoExchange.Net/wiki/Clients#processing-request-responses) on processing responses.
 
+<Details>
+<Summary>
 ### Spot API
+</Summary>
+<BlockQuote>
 
 #### Get market data
 ````C#
@@ -131,7 +135,14 @@ await bybitSocketClient.SpotStreams.SubscribeToAccountUpdatesAsync(
 	});
 ````
 
+</BlockQuote>
+</Details>
+
+<Details>
+<Summary>
 ### Usd perpetual API
+</Summary>
+<BlockQuote>
 
 #### Get market data
 ````C#
@@ -199,7 +210,14 @@ await bybitSocketClient.UsdPerpetualStreams.SubscribeToPositionUpdatesAsync(
 	});
 ````
 
+</BlockQuote>
+</Details>
+
+<Details>
+<Summary>
 ### Inverse futures API
+</Summary>
+<BlockQuote>
 
 #### Get market data
 ````C#
@@ -259,7 +277,14 @@ var userTradesResult = await bybitClient.InverseFuturesApi.Trading.GetUserTrades
 #### Streams
 The InverseFutures API has no specific streams. The InverseFutures and InversePerpetual streams are equal and available to use via the InversePerpetualsStreams property.
 
+</BlockQuote>
+</Details>
+
+<Details>
+<Summary>
 ### Inverse perpetual API
+</Summary>
+<BlockQuote>
 
 #### Get market data
 ````C#
@@ -325,3 +350,7 @@ await bybitSocketClient.InversePerpetualStreams.SubscribeToPositionUpdatesAsync(
 		// Handle position update
 	});
 ````
+
+</BlockQuote>
+</Details>
+
