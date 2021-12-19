@@ -1,6 +1,6 @@
-* [Home](https://github.com/JKorf/Bybit.Net/wiki/Home)  
+[Home](https://github.com/JKorf/Bybit.Net/wiki/Home)  
 
-* [Usage](https://github.com/JKorf/Bybit.Net/wiki/Usage)  
+[Usage](https://github.com/JKorf/Bybit.Net/wiki/Usage)  
 
 <details>
 <summary>
