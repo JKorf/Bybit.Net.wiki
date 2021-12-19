@@ -1,4 +1,4 @@
-### IBybitClientSpotApi
+*[generated documentation]*  
 *Bybit spot API endpoints*
   
 ***

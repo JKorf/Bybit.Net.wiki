@@ -1,4 +1,4 @@
-### IBybitClientUsdPerpetualApiExchangeData
+*[generated documentation]*  
 *Bybit exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>GetAnnouncementsAsync</b>
+<b>GetAnnouncementsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-announcement](https://bybit-exchange.github.io/docs/linear/#t-announcement)  
 </summary>
 <p>
 
@@ -21,8 +23,6 @@ Task<WebCallResult<IEnumerable<BybitAnnouncement>>> GetAnnouncementsAsync([Optio
 
 *The API announcements for the last 30 days*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-announcement](https://bybit-exchange.github.io/docs/linear/#t-announcement)  
-
 </p>
 </details>
 
@@ -30,7 +30,9 @@ Task<WebCallResult<IEnumerable<BybitAnnouncement>>> GetAnnouncementsAsync([Optio
 
 <details>
 <summary>
-<b>GetIndexPriceKlinesAsync</b>
+<b>GetIndexPriceKlinesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-queryindexpricekline](https://bybit-exchange.github.io/docs/linear/#t-queryindexpricekline)  
 </summary>
 <p>
 
@@ -49,8 +51,6 @@ Task<WebCallResult<IEnumerable<BybitIndexPriceKline>>> GetIndexPriceKlinesAsync(
 
 *Get index price klines*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-queryindexpricekline](https://bybit-exchange.github.io/docs/linear/#t-queryindexpricekline)  
-
 </p>
 </details>
 
@@ -58,7 +58,9 @@ Task<WebCallResult<IEnumerable<BybitIndexPriceKline>>> GetIndexPriceKlinesAsync(
 
 <details>
 <summary>
-<b>GetKlinesAsync</b>
+<b>GetKlinesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-querykline](https://bybit-exchange.github.io/docs/linear/#t-querykline)  
 </summary>
 <p>
 
@@ -77,8 +79,6 @@ Task<WebCallResult<IEnumerable<BybitKline>>> GetKlinesAsync(string symbol, Kline
 
 *Get price klines*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-querykline](https://bybit-exchange.github.io/docs/linear/#t-querykline)  
-
 </p>
 </details>
 
@@ -86,7 +86,9 @@ Task<WebCallResult<IEnumerable<BybitKline>>> GetKlinesAsync(string symbol, Kline
 
 <details>
 <summary>
-<b>GetLastFundingRateAsync</b>
+<b>GetLastFundingRateAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-fundingrate](https://bybit-exchange.github.io/docs/linear/#t-fundingrate)  
 </summary>
 <p>
 
@@ -102,8 +104,6 @@ Task<WebCallResult<BybitFundingRate>> GetLastFundingRateAsync(string symbol, [Op
 
 *Get last funding rate*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-fundingrate](https://bybit-exchange.github.io/docs/linear/#t-fundingrate)  
-
 </p>
 </details>
 
@@ -111,7 +111,9 @@ Task<WebCallResult<BybitFundingRate>> GetLastFundingRateAsync(string symbol, [Op
 
 <details>
 <summary>
-<b>GetLongShortRatioAsync</b>
+<b>GetLongShortRatioAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-marketaccountratio](https://bybit-exchange.github.io/docs/linear/#t-marketaccountratio)  
 </summary>
 <p>
 
@@ -129,8 +131,6 @@ Task<WebCallResult<IEnumerable<BybitAccountRatio>>> GetLongShortRatioAsync(strin
 
 *Get long/short ratio*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-marketaccountratio](https://bybit-exchange.github.io/docs/linear/#t-marketaccountratio)  
-
 </p>
 </details>
 
@@ -138,7 +138,9 @@ Task<WebCallResult<IEnumerable<BybitAccountRatio>>> GetLongShortRatioAsync(strin
 
 <details>
 <summary>
-<b>GetMarkPriceKlinesAsync</b>
+<b>GetMarkPriceKlinesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-markpricekline](https://bybit-exchange.github.io/docs/linear/#t-markpricekline)  
 </summary>
 <p>
 
@@ -157,8 +159,6 @@ Task<WebCallResult<IEnumerable<BybitMarkPriceKline>>> GetMarkPriceKlinesAsync(st
 
 *Get mark price klines*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-markpricekline](https://bybit-exchange.github.io/docs/linear/#t-markpricekline)  
-
 </p>
 </details>
 
@@ -166,7 +166,9 @@ Task<WebCallResult<IEnumerable<BybitMarkPriceKline>>> GetMarkPriceKlinesAsync(st
 
 <details>
 <summary>
-<b>GetOpenInterestAsync</b>
+<b>GetOpenInterestAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-marketopeninterest](https://bybit-exchange.github.io/docs/linear/#t-marketopeninterest)  
 </summary>
 <p>
 
@@ -184,8 +186,6 @@ Task<WebCallResult<IEnumerable<BybitOpenInterest>>> GetOpenInterestAsync(string 
 
 *Gets the total amount of unsettled contracts. In other words, the total number of contracts held in open positions.*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-marketopeninterest](https://bybit-exchange.github.io/docs/linear/#t-marketopeninterest)  
-
 </p>
 </details>
 
@@ -193,7 +193,9 @@ Task<WebCallResult<IEnumerable<BybitOpenInterest>>> GetOpenInterestAsync(string 
 
 <details>
 <summary>
-<b>GetOrderBookAsync</b>
+<b>GetOrderBookAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-orderbook](https://bybit-exchange.github.io/docs/linear/#t-orderbook)  
 </summary>
 <p>
 
@@ -209,8 +211,6 @@ Task<WebCallResult<IEnumerable<BybitOrderBookEntry>>> GetOrderBookAsync(string s
 
 *Get the current order book for a symbol*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-orderbook](https://bybit-exchange.github.io/docs/linear/#t-orderbook)  
-
 </p>
 </details>
 
@@ -218,7 +218,9 @@ Task<WebCallResult<IEnumerable<BybitOrderBookEntry>>> GetOrderBookAsync(string s
 
 <details>
 <summary>
-<b>GetPremiumIndexKlinesAsync</b>
+<b>GetPremiumIndexKlinesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-querypremiumindexkline](https://bybit-exchange.github.io/docs/linear/#t-querypremiumindexkline)  
 </summary>
 <p>
 
@@ -237,8 +239,6 @@ Task<WebCallResult<IEnumerable<BybitIndexPriceKline>>> GetPremiumIndexKlinesAsyn
 
 *Get premium index klines*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-querypremiumindexkline](https://bybit-exchange.github.io/docs/linear/#t-querypremiumindexkline)  
-
 </p>
 </details>
 
@@ -246,7 +246,9 @@ Task<WebCallResult<IEnumerable<BybitIndexPriceKline>>> GetPremiumIndexKlinesAsyn
 
 <details>
 <summary>
-<b>GetRecentBigTradesAsync</b>
+<b>GetRecentBigTradesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-marketbigdeal](https://bybit-exchange.github.io/docs/linear/#t-marketbigdeal)  
 </summary>
 <p>
 
@@ -263,8 +265,6 @@ Task<WebCallResult<IEnumerable<BybitBigTrade>>> GetRecentBigTradesAsync(string s
 
 *Obtain filled orders worth more than 500,000 USD within the last 24h.*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-marketbigdeal](https://bybit-exchange.github.io/docs/linear/#t-marketbigdeal)  
-
 </p>
 </details>
 
@@ -272,7 +272,9 @@ Task<WebCallResult<IEnumerable<BybitBigTrade>>> GetRecentBigTradesAsync(string s
 
 <details>
 <summary>
-<b>GetServerTimeAsync</b>
+<b>GetServerTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-servertime](https://bybit-exchange.github.io/docs/linear/#t-servertime)  
 </summary>
 <p>
 
@@ -287,8 +289,6 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] long? receiveWindow,
 
 *Get the server time*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-servertime](https://bybit-exchange.github.io/docs/linear/#t-servertime)  
-
 </p>
 </details>
 
@@ -296,7 +296,9 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] long? receiveWindow,
 
 <details>
 <summary>
-<b>GetSymbolsAsync</b>
+<b>GetSymbolsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-querysymbol](https://bybit-exchange.github.io/docs/linear/#t-querysymbol)  
 </summary>
 <p>
 
@@ -311,8 +313,6 @@ Task<WebCallResult<IEnumerable<BybitSymbol>>> GetSymbolsAsync([Optional] long? r
 
 *Get all supported symbols*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-querysymbol](https://bybit-exchange.github.io/docs/linear/#t-querysymbol)  
-
 </p>
 </details>
 
@@ -320,7 +320,9 @@ Task<WebCallResult<IEnumerable<BybitSymbol>>> GetSymbolsAsync([Optional] long? r
 
 <details>
 <summary>
-<b>GetTickerAsync</b>
+<b>GetTickerAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-latestsymbolinfo](https://bybit-exchange.github.io/docs/linear/#t-latestsymbolinfo)  
 </summary>
 <p>
 
@@ -336,8 +338,6 @@ Task<WebCallResult<IEnumerable<BybitTicker>>> GetTickerAsync([Optional] string? 
 
 *The ticker info for a symbol*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-latestsymbolinfo](https://bybit-exchange.github.io/docs/linear/#t-latestsymbolinfo)  
-
 </p>
 </details>
 
@@ -345,7 +345,9 @@ Task<WebCallResult<IEnumerable<BybitTicker>>> GetTickerAsync([Optional] string? 
 
 <details>
 <summary>
-<b>GetTradeHistoryAsync</b>
+<b>GetTradeHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-publictradingrecords](https://bybit-exchange.github.io/docs/linear/#t-publictradingrecords)  
 </summary>
 <p>
 
@@ -361,8 +363,6 @@ Task<WebCallResult<IEnumerable<BybitTrade>>> GetTradeHistoryAsync(string symbol,
 |`ct`|Cancellation token|
 
 *Get public trade history*  
-
-[https://bybit-exchange.github.io/docs/linear/#t-publictradingrecords](https://bybit-exchange.github.io/docs/linear/#t-publictradingrecords)  
 
 </p>
 </details>

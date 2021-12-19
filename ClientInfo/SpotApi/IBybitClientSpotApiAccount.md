@@ -1,4 +1,4 @@
-### IBybitClientSpotApiAccount
+*[generated documentation]*  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>GetBalancesAsync</b>
+<b>GetBalancesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-balance](https://bybit-exchange.github.io/docs/spot/#t-balance)  
 </summary>
 <p>
 
@@ -20,8 +22,6 @@ Task<WebCallResult<IEnumerable<BybitSpotBalance>>> GetBalancesAsync([Optional] l
 |`ct`|Cancellation token|
 
 *Get wallet balances*  
-
-[https://bybit-exchange.github.io/docs/spot/#t-balance](https://bybit-exchange.github.io/docs/spot/#t-balance)  
 
 </p>
 </details>

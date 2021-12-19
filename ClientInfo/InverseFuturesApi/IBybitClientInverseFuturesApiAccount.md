@@ -1,4 +1,4 @@
-### IBybitClientInverseFuturesApiAccount
+*[generated documentation]*  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
@@ -6,32 +6,9 @@
 
 <details>
 <summary>
-<b>BybitBalance>>> GetBalancesAsync</b>
-</summary>
-<p>
+<b>ChangeMarginAsync</b>  
 
-```C#  
-Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
-```  
-
-|Parameter|Description|
-|---|---|
-|`asset`|Filter by asset|
-|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
-|`ct`|Cancellation token|
-
-*Get wallet balances*  
-
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-wallet](https://bybit-exchange.github.io/docs/inverse_futures/#t-wallet)  
-
-</p>
-</details>
-
-***
-
-<details>
-<summary>
-<b>ChangeMarginAsync</b>
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-changemargin](https://bybit-exchange.github.io/docs/inverse_futures/#t-changemargin)  
 </summary>
 <p>
 
@@ -49,8 +26,6 @@ Task<WebCallResult<decimal>> ChangeMarginAsync(string symbol, PositionMode mode,
 
 *Change margin*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-changemargin](https://bybit-exchange.github.io/docs/inverse_futures/#t-changemargin)  
-
 </p>
 </details>
 
@@ -58,7 +33,9 @@ Task<WebCallResult<decimal>> ChangeMarginAsync(string symbol, PositionMode mode,
 
 <details>
 <summary>
-<b>GetApiKeyInfoAsync</b>
+<b>GetApiKeyInfoAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-key](https://bybit-exchange.github.io/docs/inverse_futures/#t-key)  
 </summary>
 <p>
 
@@ -73,8 +50,6 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 *Get Api key info*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-key](https://bybit-exchange.github.io/docs/inverse_futures/#t-key)  
-
 </p>
 </details>
 
@@ -82,7 +57,9 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 <details>
 <summary>
-<b>GetAssetExchangeHistoryAsync</b>
+<b>GetAssetExchangeHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-assetexchangerecords)  
 </summary>
 <p>
 
@@ -100,7 +77,30 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 *Get asset exchange history*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-assetexchangerecords)  
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>GetBalancesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-wallet](https://bybit-exchange.github.io/docs/inverse_futures/#t-wallet)  
+</summary>
+<p>
+
+```C#  
+Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`asset`|Filter by asset|
+|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
+|`ct`|Cancellation token|
+
+*Get wallet balances*  
 
 </p>
 </details>
@@ -109,7 +109,9 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 <details>
 <summary>
-<b>GetPositionsAsync</b>
+<b>GetPositionsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-myposition](https://bybit-exchange.github.io/docs/inverse_futures/#t-myposition)  
 </summary>
 <p>
 
@@ -125,8 +127,6 @@ Task<WebCallResult<IEnumerable<BybitPosition>>> GetPositionsAsync([Optional] str
 
 *Get user positions*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-myposition](https://bybit-exchange.github.io/docs/inverse_futures/#t-myposition)  
-
 </p>
 </details>
 
@@ -134,7 +134,9 @@ Task<WebCallResult<IEnumerable<BybitPosition>>> GetPositionsAsync([Optional] str
 
 <details>
 <summary>
-<b>GetProfitAndLossHistoryAsync</b>
+<b>GetProfitAndLossHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/inverse_futures/#t-closedprofitandloss)  
 </summary>
 <p>
 
@@ -155,8 +157,6 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 *Get user's profit and loss records*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/inverse_futures/#t-closedprofitandloss)  
-
 </p>
 </details>
 
@@ -164,7 +164,9 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 <details>
 <summary>
-<b>GetRiskLimitAsync</b>
+<b>GetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-getrisklimit](https://bybit-exchange.github.io/docs/inverse_futures/#t-getrisklimit)  
 </summary>
 <p>
 
@@ -180,8 +182,6 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync([Optional] st
 
 *Get position risk limit*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-getrisklimit](https://bybit-exchange.github.io/docs/inverse_futures/#t-getrisklimit)  
-
 </p>
 </details>
 
@@ -189,7 +189,9 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync([Optional] st
 
 <details>
 <summary>
-<b>GetWalletFundHistoryAsync</b>
+<b>GetWalletFundHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-walletrecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-walletrecords)  
 </summary>
 <p>
 
@@ -210,8 +212,6 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 *Get wallet fund endpoints*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-walletrecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-walletrecords)  
-
 </p>
 </details>
 
@@ -219,7 +219,9 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 <details>
 <summary>
-<b>GetWithdrawalHistoryAsync</b>
+<b>GetWithdrawalHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-withdrawrecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-withdrawrecords)  
 </summary>
 <p>
 
@@ -240,8 +242,6 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 *Get withdrawal history*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-withdrawrecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-withdrawrecords)  
-
 </p>
 </details>
 
@@ -249,7 +249,9 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 <details>
 <summary>
-<b>SetFullPartialPositionModeAsync</b>
+<b>SetFullPartialPositionModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-switchmode](https://bybit-exchange.github.io/docs/inverse_futures/#t-switchmode)  
 </summary>
 <p>
 
@@ -266,8 +268,6 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 *Switch between full or partial Stop loss/Take profit mode*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-switchmode](https://bybit-exchange.github.io/docs/inverse_futures/#t-switchmode)  
-
 </p>
 </details>
 
@@ -275,7 +275,9 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 <details>
 <summary>
-<b>SetIsolatedModeAsync</b>
+<b>SetIsolatedModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-marginswitch](https://bybit-exchange.github.io/docs/inverse_futures/#t-marginswitch)  
 </summary>
 <p>
 
@@ -294,8 +296,6 @@ Task<WebCallResult> SetIsolatedModeAsync(string symbol, bool isIsolated, decimal
 
 *Switch between cross and isolated mode.*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-marginswitch](https://bybit-exchange.github.io/docs/inverse_futures/#t-marginswitch)  
-
 </p>
 </details>
 
@@ -303,7 +303,9 @@ Task<WebCallResult> SetIsolatedModeAsync(string symbol, bool isIsolated, decimal
 
 <details>
 <summary>
-<b>SetLeverageAsync</b>
+<b>SetLeverageAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-setleverage](https://bybit-exchange.github.io/docs/inverse_futures/#t-setleverage)  
 </summary>
 <p>
 
@@ -321,8 +323,6 @@ Task<WebCallResult<int>> SetLeverageAsync(string symbol, int buyLeverage, int se
 
 *Set leerage*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-setleverage](https://bybit-exchange.github.io/docs/inverse_futures/#t-setleverage)  
-
 </p>
 </details>
 
@@ -330,7 +330,9 @@ Task<WebCallResult<int>> SetLeverageAsync(string symbol, int buyLeverage, int se
 
 <details>
 <summary>
-<b>SetPositionModeAsync</b>
+<b>SetPositionModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-switchpositionmode](https://bybit-exchange.github.io/docs/inverse_futures/#t-switchpositionmode)  
 </summary>
 <p>
 
@@ -349,8 +351,6 @@ Task<WebCallResult> SetPositionModeAsync(string symbol, bool hedgeMode, [Optiona
 *If you are in One-Way Mode, you can only open one position on Buy or Sell side;*  
 *If you are in Hedge Mode, you can open both Buy and Sell side positions simultaneously.*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-switchpositionmode](https://bybit-exchange.github.io/docs/inverse_futures/#t-switchpositionmode)  
-
 </p>
 </details>
 
@@ -358,7 +358,9 @@ Task<WebCallResult> SetPositionModeAsync(string symbol, bool hedgeMode, [Optiona
 
 <details>
 <summary>
-<b>SetRiskLimitAsync</b>
+<b>SetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-risklimit](https://bybit-exchange.github.io/docs/inverse_futures/#t-risklimit)  
 </summary>
 <p>
 
@@ -375,8 +377,6 @@ Task<WebCallResult<BybitRiskId>> SetRiskLimitAsync(string symbol, long riskId, [
 |`ct`|Cancellation token|
 
 *Set position risk*  
-
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-risklimit](https://bybit-exchange.github.io/docs/inverse_futures/#t-risklimit)  
 
 </p>
 </details>

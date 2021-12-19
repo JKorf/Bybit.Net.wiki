@@ -1,4 +1,4 @@
-### IBybitClientGeneralApi
+*[generated documentation]*  
 *Bybit general API endpoints*
   
 ***

@@ -1,4 +1,4 @@
-### IBybitSocketClientUsdPerpetualStreams
+*[generated documentation]*  
 *Bybit usd perpetual streams*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>SubscribeToBalanceUpdatesAsync</b>
+<b>SubscribeToBalanceUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketwallet](https://bybit-exchange.github.io/docs/linear/#t-websocketwallet)  
 </summary>
 <p>
 
@@ -21,8 +23,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataE
 
 *Subscribe to user balance updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketwallet](https://bybit-exchange.github.io/docs/linear/#t-websocketwallet)  
-
 </p>
 </details>
 
@@ -30,7 +30,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToBalanceUpdatesAsync(Action<DataE
 
 <details>
 <summary>
-<b>SubscribeToKlinesUpdatesAsync</b>
+<b>SubscribeToKlinesUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
 </summary>
 <p>
 
@@ -46,8 +48,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlinesUpdatesAsync(KlineInterval
 
 *Subscribe to kline (candlestick) updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
-
 </p>
 </details>
 
@@ -55,7 +55,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlinesUpdatesAsync(KlineInterval
 
 <details>
 <summary>
-<b>SubscribeToKlineUpdatesAsync</b>
+<b>SubscribeToKlineUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
 </summary>
 <p>
 
@@ -72,8 +74,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 *Subscribe to kline (candlestick) updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
-
 </p>
 </details>
 
@@ -81,7 +81,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 <details>
 <summary>
-<b>SubscribeToKlineUpdatesAsync</b>
+<b>SubscribeToKlineUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
 </summary>
 <p>
 
@@ -98,8 +100,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(IEnumerable<st
 
 *Subscribe to kline (candlestick) updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketkline](https://bybit-exchange.github.io/docs/linear/#t-websocketkline)  
-
 </p>
 </details>
 
@@ -107,7 +107,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(IEnumerable<st
 
 <details>
 <summary>
-<b>SubscribeToLiquidationsUpdatesAsync</b>
+<b>SubscribeToLiquidationsUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
 </summary>
 <p>
 
@@ -122,8 +124,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationsUpdatesAsync(Action<
 
 *Subscribe to liquidation order updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
-
 </p>
 </details>
 
@@ -131,7 +131,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationsUpdatesAsync(Action<
 
 <details>
 <summary>
-<b>SubscribeToLiquidationUpdatesAsync</b>
+<b>SubscribeToLiquidationUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
 </summary>
 <p>
 
@@ -147,8 +149,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationUpdatesAsync(string s
 
 *Subscribe to liquidation order updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
-
 </p>
 </details>
 
@@ -156,7 +156,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationUpdatesAsync(string s
 
 <details>
 <summary>
-<b>SubscribeToLiquidationUpdatesAsync</b>
+<b>SubscribeToLiquidationUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
 </summary>
 <p>
 
@@ -172,8 +174,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationUpdatesAsync(IEnumera
 
 *Subscribe to liquidation order updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation](https://bybit-exchange.github.io/docs/linear/#t-websocketliquidation)  
-
 </p>
 </details>
 
@@ -181,7 +181,10 @@ Task<CallResult<UpdateSubscription>> SubscribeToLiquidationUpdatesAsync(IEnumera
 
 <details>
 <summary>
-<b>SubscribeToOrderBooksUpdatesAsync</b>
+<b>SubscribeToOrderBooksUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
 </summary>
 <p>
 
@@ -198,9 +201,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBooksUpdatesAsync(int limit
 
 *Subscribe to orderbook updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
-
 </p>
 </details>
 
@@ -208,7 +208,10 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBooksUpdatesAsync(int limit
 
 <details>
 <summary>
-<b>SubscribeToOrderBookUpdatesAsync</b>
+<b>SubscribeToOrderBookUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
 </summary>
 <p>
 
@@ -226,9 +229,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 *Subscribe to orderbook updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
-
 </p>
 </details>
 
@@ -236,7 +236,10 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 <details>
 <summary>
-<b>SubscribeToOrderBookUpdatesAsync</b>
+<b>SubscribeToOrderBookUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
 </summary>
 <p>
 
@@ -254,9 +257,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(IEnumerabl
 
 *Subscribe to orderbook updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook25)  
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200](https://bybit-exchange.github.io/docs/linear/#t-websocketorderbook200)  
-
 </p>
 </details>
 
@@ -264,7 +264,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(IEnumerabl
 
 <details>
 <summary>
-<b>SubscribeToOrderUpdatesAsync</b>
+<b>SubscribeToOrderUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketorder](https://bybit-exchange.github.io/docs/linear/#t-websocketorder)  
 </summary>
 <p>
 
@@ -279,8 +281,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(Action<DataEve
 
 *Subscribe to user order updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketorder](https://bybit-exchange.github.io/docs/linear/#t-websocketorder)  
-
 </p>
 </details>
 
@@ -288,7 +288,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderUpdatesAsync(Action<DataEve
 
 <details>
 <summary>
-<b>SubscribeToPositionUpdatesAsync</b>
+<b>SubscribeToPositionUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketposition](https://bybit-exchange.github.io/docs/linear/#t-websocketposition)  
 </summary>
 <p>
 
@@ -303,8 +305,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToPositionUpdatesAsync(Action<Data
 
 *Subscribe to user position updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketposition](https://bybit-exchange.github.io/docs/linear/#t-websocketposition)  
-
 </p>
 </details>
 
@@ -312,7 +312,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToPositionUpdatesAsync(Action<Data
 
 <details>
 <summary>
-<b>SubscribeToStopOrderUpdatesAsync</b>
+<b>SubscribeToStopOrderUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketstoporder](https://bybit-exchange.github.io/docs/linear/#t-websocketstoporder)  
 </summary>
 <p>
 
@@ -327,8 +329,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<Dat
 
 *Subscribe to user stop order updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketstoporder](https://bybit-exchange.github.io/docs/linear/#t-websocketstoporder)  
-
 </p>
 </details>
 
@@ -336,7 +336,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToStopOrderUpdatesAsync(Action<Dat
 
 <details>
 <summary>
-<b>SubscribeToTickersUpdatesAsync</b>
+<b>SubscribeToTickersUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
 </summary>
 <p>
 
@@ -351,8 +353,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickersUpdatesAsync(Action<DataE
 
 *Subscribe to ticker updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
-
 </p>
 </details>
 
@@ -360,7 +360,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickersUpdatesAsync(Action<DataE
 
 <details>
 <summary>
-<b>SubscribeToTickerUpdatesAsync</b>
+<b>SubscribeToTickerUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
 </summary>
 <p>
 
@@ -376,8 +378,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 *Subscribe to ticker updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
-
 </p>
 </details>
 
@@ -385,7 +385,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 <details>
 <summary>
-<b>SubscribeToTickerUpdatesAsync</b>
+<b>SubscribeToTickerUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
 </summary>
 <p>
 
@@ -401,8 +403,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(IEnumerable<s
 
 *Subscribe to ticker updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo](https://bybit-exchange.github.io/docs/linear/#t-websocketinstrumentinfo)  
-
 </p>
 </details>
 
@@ -410,7 +410,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(IEnumerable<s
 
 <details>
 <summary>
-<b>SubscribeToTradesUpdatesAsync</b>
+<b>SubscribeToTradesUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
 </summary>
 <p>
 
@@ -425,8 +427,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradesUpdatesAsync(Action<DataEv
 
 *Subscribe to public trade updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
-
 </p>
 </details>
 
@@ -434,7 +434,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradesUpdatesAsync(Action<DataEv
 
 <details>
 <summary>
-<b>SubscribeToTradeUpdatesAsync</b>
+<b>SubscribeToTradeUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
 </summary>
 <p>
 
@@ -450,8 +452,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol,
 
 *Subscribe to public trade updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
-
 </p>
 </details>
 
@@ -459,7 +459,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol,
 
 <details>
 <summary>
-<b>SubscribeToTradeUpdatesAsync</b>
+<b>SubscribeToTradeUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
 </summary>
 <p>
 
@@ -475,8 +477,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(IEnumerable<st
 
 *Subscribe to public trade updates*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-websockettrade](https://bybit-exchange.github.io/docs/linear/#t-websockettrade)  
-
 </p>
 </details>
 
@@ -484,7 +484,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(IEnumerable<st
 
 <details>
 <summary>
-<b>SubscribeToUserTradeUpdatesAsync</b>
+<b>SubscribeToUserTradeUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-websocketexecution](https://bybit-exchange.github.io/docs/linear/#t-websocketexecution)  
 </summary>
 <p>
 
@@ -498,8 +500,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToUserTradeUpdatesAsync(Action<Dat
 |`ct`|Cancellation token for closing this subscription|
 
 *Subscribe to user trade updates*  
-
-[https://bybit-exchange.github.io/docs/linear/#t-websocketexecution](https://bybit-exchange.github.io/docs/linear/#t-websocketexecution)  
 
 </p>
 </details>

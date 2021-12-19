@@ -1,4 +1,4 @@
-### IBybitClientInversePerpetualApi
+*[generated documentation]*  
 *Bybit inverse perpetual API endpoints*
   
 ***

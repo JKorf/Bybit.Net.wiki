@@ -1,4 +1,4 @@
-### IBybitClientUsdPerpetualApiAccount
+*[generated documentation]*  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
@@ -6,7 +6,8 @@
 
 <details>
 <summary>
-<b>AddReduceMarginAsync</b>
+<b>AddReduceMarginAsync</b>  
+
 </summary>
 <p>
 
@@ -31,32 +32,9 @@ Task<WebCallResult<BybitMarginResult>> AddReduceMarginAsync(string symbol, Order
 
 <details>
 <summary>
-<b>BybitBalance>>> GetBalancesAsync</b>
-</summary>
-<p>
+<b>GetApiKeyInfoAsync</b>  
 
-```C#  
-Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
-```  
-
-|Parameter|Description|
-|---|---|
-|`asset`|Filter by asset|
-|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
-|`ct`|Cancellation token|
-
-*Get wallet balances*  
-
-[https://bybit-exchange.github.io/docs/linear/#t-balance](https://bybit-exchange.github.io/docs/linear/#t-balance)  
-
-</p>
-</details>
-
-***
-
-<details>
-<summary>
-<b>GetApiKeyInfoAsync</b>
+[https://bybit-exchange.github.io/docs/linear/#t-key](https://bybit-exchange.github.io/docs/linear/#t-key)  
 </summary>
 <p>
 
@@ -71,8 +49,6 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 *Get Api key info*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-key](https://bybit-exchange.github.io/docs/linear/#t-key)  
-
 </p>
 </details>
 
@@ -80,7 +56,9 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 <details>
 <summary>
-<b>GetAssetExchangeHistoryAsync</b>
+<b>GetAssetExchangeHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/linear/#t-assetexchangerecords)  
 </summary>
 <p>
 
@@ -98,7 +76,30 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 *Get asset exchange history*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/linear/#t-assetexchangerecords)  
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>GetBalancesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-balance](https://bybit-exchange.github.io/docs/linear/#t-balance)  
+</summary>
+<p>
+
+```C#  
+Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`asset`|Filter by asset|
+|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
+|`ct`|Cancellation token|
+
+*Get wallet balances*  
 
 </p>
 </details>
@@ -107,7 +108,9 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 <details>
 <summary>
-<b>GetPositionAsync</b>
+<b>GetPositionAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-myposition](https://bybit-exchange.github.io/docs/linear/#t-myposition)  
 </summary>
 <p>
 
@@ -123,8 +126,6 @@ Task<WebCallResult<IEnumerable<BybitPositionUsd>>> GetPositionAsync(string symbo
 
 *Get user positions*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-myposition](https://bybit-exchange.github.io/docs/linear/#t-myposition)  
-
 </p>
 </details>
 
@@ -132,7 +133,9 @@ Task<WebCallResult<IEnumerable<BybitPositionUsd>>> GetPositionAsync(string symbo
 
 <details>
 <summary>
-<b>GetPositionsAsync</b>
+<b>GetPositionsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-myposition](https://bybit-exchange.github.io/docs/linear/#t-myposition)  
 </summary>
 <p>
 
@@ -147,8 +150,6 @@ Task<WebCallResult<IEnumerable<BybitPositionUsd>>> GetPositionsAsync([Optional] 
 
 *Get user positions*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-myposition](https://bybit-exchange.github.io/docs/linear/#t-myposition)  
-
 </p>
 </details>
 
@@ -156,7 +157,9 @@ Task<WebCallResult<IEnumerable<BybitPositionUsd>>> GetPositionsAsync([Optional] 
 
 <details>
 <summary>
-<b>GetProfitAndLossHistoryAsync</b>
+<b>GetProfitAndLossHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/linear/#t-closedprofitandloss)  
 </summary>
 <p>
 
@@ -177,8 +180,6 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 *Get user's profit and loss records*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/linear/#t-closedprofitandloss)  
-
 </p>
 </details>
 
@@ -186,7 +187,9 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 <details>
 <summary>
-<b>GetRiskLimitAsync</b>
+<b>GetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-getrisklimit](https://bybit-exchange.github.io/docs/linear/#t-getrisklimit)  
 </summary>
 <p>
 
@@ -202,8 +205,6 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync(string symbol
 
 *Get position risk limit*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-getrisklimit](https://bybit-exchange.github.io/docs/linear/#t-getrisklimit)  
-
 </p>
 </details>
 
@@ -211,7 +212,9 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync(string symbol
 
 <details>
 <summary>
-<b>GetUserLastFundingFeeAsync</b>
+<b>GetUserLastFundingFeeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-mylastfundingfee](https://bybit-exchange.github.io/docs/linear/#t-mylastfundingfee)  
 </summary>
 <p>
 
@@ -227,8 +230,6 @@ Task<WebCallResult<BybitFundingSettlement>> GetUserLastFundingFeeAsync(string sy
 
 *Get user last funding fee*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-mylastfundingfee](https://bybit-exchange.github.io/docs/linear/#t-mylastfundingfee)  
-
 </p>
 </details>
 
@@ -236,7 +237,9 @@ Task<WebCallResult<BybitFundingSettlement>> GetUserLastFundingFeeAsync(string sy
 
 <details>
 <summary>
-<b>GetUserPredictedFundingRateAsync</b>
+<b>GetUserPredictedFundingRateAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-predictedfunding](https://bybit-exchange.github.io/docs/linear/#t-predictedfunding)  
 </summary>
 <p>
 
@@ -252,8 +255,6 @@ Task<WebCallResult<BybitPredictedFunding>> GetUserPredictedFundingRateAsync(stri
 
 *Get predicted next funding rate*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-predictedfunding](https://bybit-exchange.github.io/docs/linear/#t-predictedfunding)  
-
 </p>
 </details>
 
@@ -261,7 +262,9 @@ Task<WebCallResult<BybitPredictedFunding>> GetUserPredictedFundingRateAsync(stri
 
 <details>
 <summary>
-<b>GetWalletFundHistoryAsync</b>
+<b>GetWalletFundHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-walletrecords](https://bybit-exchange.github.io/docs/linear/#t-walletrecords)  
 </summary>
 <p>
 
@@ -282,8 +285,6 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 *Get wallet fund endpoints*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-walletrecords](https://bybit-exchange.github.io/docs/linear/#t-walletrecords)  
-
 </p>
 </details>
 
@@ -291,7 +292,9 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 <details>
 <summary>
-<b>GetWithdrawalHistoryAsync</b>
+<b>GetWithdrawalHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-withdrawrecords](https://bybit-exchange.github.io/docs/linear/#t-withdrawrecords)  
 </summary>
 <p>
 
@@ -312,8 +315,6 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 *Get withdrawal history*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-withdrawrecords](https://bybit-exchange.github.io/docs/linear/#t-withdrawrecords)  
-
 </p>
 </details>
 
@@ -321,7 +322,9 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 <details>
 <summary>
-<b>SetAutoAddMarginAsync</b>
+<b>SetAutoAddMarginAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-setautoaddmargin](https://bybit-exchange.github.io/docs/linear/#t-setautoaddmargin)  
 </summary>
 <p>
 
@@ -339,8 +342,6 @@ Task<WebCallResult> SetAutoAddMarginAsync(string symbol, OrderSide side, bool au
 
 *Set auto add margin switch*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-setautoaddmargin](https://bybit-exchange.github.io/docs/linear/#t-setautoaddmargin)  
-
 </p>
 </details>
 
@@ -348,7 +349,9 @@ Task<WebCallResult> SetAutoAddMarginAsync(string symbol, OrderSide side, bool au
 
 <details>
 <summary>
-<b>SetFullPartialPositionModeAsync</b>
+<b>SetFullPartialPositionModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-switchmode](https://bybit-exchange.github.io/docs/linear/#t-switchmode)  
 </summary>
 <p>
 
@@ -365,8 +368,6 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 *Switch between full or partial Stop loss/Take profit mode*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-switchmode](https://bybit-exchange.github.io/docs/linear/#t-switchmode)  
-
 </p>
 </details>
 
@@ -374,7 +375,9 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 <details>
 <summary>
-<b>SetLeverageAsync</b>
+<b>SetLeverageAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-setleverage](https://bybit-exchange.github.io/docs/linear/#t-setleverage)  
 </summary>
 <p>
 
@@ -392,8 +395,6 @@ Task<WebCallResult> SetLeverageAsync(string symbol, int buyLeverage, int sellLev
 
 *Set leverage*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-setleverage](https://bybit-exchange.github.io/docs/linear/#t-setleverage)  
-
 </p>
 </details>
 
@@ -401,7 +402,9 @@ Task<WebCallResult> SetLeverageAsync(string symbol, int buyLeverage, int sellLev
 
 <details>
 <summary>
-<b>SetPositionModeAsync</b>
+<b>SetPositionModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-marginswitch](https://bybit-exchange.github.io/docs/linear/#t-marginswitch)  
 </summary>
 <p>
 
@@ -420,8 +423,6 @@ Task<WebCallResult> SetPositionModeAsync(string symbol, bool isIsolated, decimal
 
 *Switch Cross/Isolated; must set leverage value when switching from Cross to Isolated*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-marginswitch](https://bybit-exchange.github.io/docs/linear/#t-marginswitch)  
-
 </p>
 </details>
 
@@ -429,7 +430,9 @@ Task<WebCallResult> SetPositionModeAsync(string symbol, bool isIsolated, decimal
 
 <details>
 <summary>
-<b>SetRiskLimitAsync</b>
+<b>SetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-setrisklimit](https://bybit-exchange.github.io/docs/linear/#t-setrisklimit)  
 </summary>
 <p>
 
@@ -446,8 +449,6 @@ Task<WebCallResult<BybitRiskId>> SetRiskLimitAsync(string symbol, OrderSide side
 |`ct`|Cancellation token|
 
 *Set position risk*  
-
-[https://bybit-exchange.github.io/docs/linear/#t-setrisklimit](https://bybit-exchange.github.io/docs/linear/#t-setrisklimit)  
 
 </p>
 </details>

@@ -1,4 +1,4 @@
-### IBybitClientGeneralApiTransfer
+*[generated documentation]*  
 *Bybit asset transfer endpoints*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>CreateInternalTransferAsync</b>
+<b>CreateInternalTransferAsync</b>  
+
+[https://bybit-exchange.github.io/docs/account_asset/#t-createinternaltransfer](https://bybit-exchange.github.io/docs/account_asset/#t-createinternaltransfer)  
 </summary>
 <p>
 
@@ -26,8 +28,6 @@ Task<WebCallResult<BybitTransfer>> CreateInternalTransferAsync(string transferId
 
 *Create a new transfer from one account type to the other*  
 
-[https://bybit-exchange.github.io/docs/account_asset/#t-createinternaltransfer](https://bybit-exchange.github.io/docs/account_asset/#t-createinternaltransfer)  
-
 </p>
 </details>
 
@@ -35,7 +35,9 @@ Task<WebCallResult<BybitTransfer>> CreateInternalTransferAsync(string transferId
 
 <details>
 <summary>
-<b>CreateSubAccountTransferAsync</b>
+<b>CreateSubAccountTransferAsync</b>  
+
+[https://bybit-exchange.github.io/docs/account_asset/#t-createsubaccounttransfer](https://bybit-exchange.github.io/docs/account_asset/#t-createsubaccounttransfer)  
 </summary>
 <p>
 
@@ -55,8 +57,6 @@ Task<WebCallResult<BybitTransfer>> CreateSubAccountTransferAsync(string transfer
 
 *Create a new transfer for a subaccount*  
 
-[https://bybit-exchange.github.io/docs/account_asset/#t-createsubaccounttransfer](https://bybit-exchange.github.io/docs/account_asset/#t-createsubaccounttransfer)  
-
 </p>
 </details>
 
@@ -64,7 +64,8 @@ Task<WebCallResult<BybitTransfer>> CreateSubAccountTransferAsync(string transfer
 
 <details>
 <summary>
-<b>GetSubAccountsAsync</b>
+<b>GetSubAccountsAsync</b>  
+
 </summary>
 <p>
 
@@ -86,7 +87,9 @@ Task<WebCallResult<BybitSubAccountList>> GetSubAccountsAsync([Optional] long? re
 
 <details>
 <summary>
-<b>GetSubAccountTransferHistoryAsync</b>
+<b>GetSubAccountTransferHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/account_asset/#t-querysubaccounttransferlist](https://bybit-exchange.github.io/docs/account_asset/#t-querysubaccounttransferlist)  
 </summary>
 <p>
 
@@ -109,8 +112,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitSubAccountTransferDetails>>>
 
 *Get history of sub account transfers*  
 
-[https://bybit-exchange.github.io/docs/account_asset/#t-querysubaccounttransferlist](https://bybit-exchange.github.io/docs/account_asset/#t-querysubaccounttransferlist)  
-
 </p>
 </details>
 
@@ -118,7 +119,9 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitSubAccountTransferDetails>>>
 
 <details>
 <summary>
-<b>GetTransferHistoryAsync</b>
+<b>GetTransferHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/account_asset/#t-querytransferlist](https://bybit-exchange.github.io/docs/account_asset/#t-querytransferlist)  
 </summary>
 <p>
 
@@ -140,8 +143,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitInternalTransferDetails>>>> 
 |`ct`|Cancellation token|
 
 *Get history of transfers*  
-
-[https://bybit-exchange.github.io/docs/account_asset/#t-querytransferlist](https://bybit-exchange.github.io/docs/account_asset/#t-querytransferlist)  
 
 </p>
 </details>

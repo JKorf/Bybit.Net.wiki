@@ -1,4 +1,4 @@
-### IBybitClientSpotApiTrading
+*[generated documentation]*  
 *Bybit trading endpoints, placing and mananging orders.*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>CancelOrderAsync</b>
+<b>CancelOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-cancelactive](https://bybit-exchange.github.io/docs/spot/#t-cancelactive)  
 </summary>
 <p>
 
@@ -23,8 +25,6 @@ Task<WebCallResult<BybitSpotOrderPlaced>> CancelOrderAsync([Optional] long? orde
 
 *Cancel an active order. Either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-cancelactive](https://bybit-exchange.github.io/docs/spot/#t-cancelactive)  
-
 </p>
 </details>
 
@@ -32,7 +32,9 @@ Task<WebCallResult<BybitSpotOrderPlaced>> CancelOrderAsync([Optional] long? orde
 
 <details>
 <summary>
-<b>GetOpenOrdersAsync</b>
+<b>GetOpenOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-openorders](https://bybit-exchange.github.io/docs/spot/#t-openorders)  
 </summary>
 <p>
 
@@ -50,8 +52,6 @@ Task<WebCallResult<IEnumerable<BybitSpotOrder>>> GetOpenOrdersAsync([Optional] s
 
 *Get open orders*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-openorders](https://bybit-exchange.github.io/docs/spot/#t-openorders)  
-
 </p>
 </details>
 
@@ -59,7 +59,9 @@ Task<WebCallResult<IEnumerable<BybitSpotOrder>>> GetOpenOrdersAsync([Optional] s
 
 <details>
 <summary>
-<b>GetOrderAsync</b>
+<b>GetOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-getactive](https://bybit-exchange.github.io/docs/spot/#t-getactive)  
 </summary>
 <p>
 
@@ -76,8 +78,6 @@ Task<WebCallResult<BybitSpotOrder>> GetOrderAsync([Optional] long? orderId, [Opt
 
 *Get order, either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-getactive](https://bybit-exchange.github.io/docs/spot/#t-getactive)  
-
 </p>
 </details>
 
@@ -85,7 +85,9 @@ Task<WebCallResult<BybitSpotOrder>> GetOrderAsync([Optional] long? orderId, [Opt
 
 <details>
 <summary>
-<b>GetOrdersAsync</b>
+<b>GetOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-orderhistory](https://bybit-exchange.github.io/docs/spot/#t-orderhistory)  
 </summary>
 <p>
 
@@ -103,8 +105,6 @@ Task<WebCallResult<IEnumerable<BybitSpotOrder>>> GetOrdersAsync([Optional] strin
 
 *Get orders*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-orderhistory](https://bybit-exchange.github.io/docs/spot/#t-orderhistory)  
-
 </p>
 </details>
 
@@ -112,7 +112,9 @@ Task<WebCallResult<IEnumerable<BybitSpotOrder>>> GetOrdersAsync([Optional] strin
 
 <details>
 <summary>
-<b>GetUserTradesAsync</b>
+<b>GetUserTradesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-tradehistory](https://bybit-exchange.github.io/docs/spot/#t-tradehistory)  
 </summary>
 <p>
 
@@ -131,8 +133,6 @@ Task<WebCallResult<IEnumerable<BybitSpotUserTrade>>> GetUserTradesAsync([Optiona
 
 *Get user trade history*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-tradehistory](https://bybit-exchange.github.io/docs/spot/#t-tradehistory)  
-
 </p>
 </details>
 
@@ -140,7 +140,9 @@ Task<WebCallResult<IEnumerable<BybitSpotUserTrade>>> GetUserTradesAsync([Optiona
 
 <details>
 <summary>
-<b>PlaceOrderAsync</b>
+<b>PlaceOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-placeactive](https://bybit-exchange.github.io/docs/spot/#t-placeactive)  
 </summary>
 <p>
 
@@ -153,7 +155,7 @@ Task<WebCallResult<BybitSpotOrderPlaced>> PlaceOrderAsync(string symbol, OrderSi
 |`symbol`|The symbol|
 |`side`|Order side|
 |`type`|Order type|
-|`quantity`|Quantity|
+|`quantity`|Quantity of the order. Note that for market buy orders this is the quantity of quote asset, otherwise it's in base asset|
 |`price`|Price|
 |`timeInForce`|Time in force|
 |`clientOrderId`|Client order id|
@@ -161,8 +163,6 @@ Task<WebCallResult<BybitSpotOrderPlaced>> PlaceOrderAsync(string symbol, OrderSi
 |`ct`|Cancellation token|
 
 *Place a new order*  
-
-[https://bybit-exchange.github.io/docs/spot/#t-placeactive](https://bybit-exchange.github.io/docs/spot/#t-placeactive)  
 
 </p>
 </details>

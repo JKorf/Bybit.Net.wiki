@@ -1,4 +1,4 @@
-### IBybitClientInverseFuturesApiTrading
+*[generated documentation]*  
 *Bybit trading endpoints, placing and mananging orders.*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>CancelAllConditionalOrdersAsync</b>
+<b>CancelAllConditionalOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallcond)  
 </summary>
 <p>
 
@@ -22,8 +24,6 @@ Task<WebCallResult<IEnumerable<BybitCanceledConditionalOrder>>> CancelAllConditi
 
 *Cancel all active conditional orders for a symbol*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallcond)  
-
 </p>
 </details>
 
@@ -31,7 +31,9 @@ Task<WebCallResult<IEnumerable<BybitCanceledConditionalOrder>>> CancelAllConditi
 
 <details>
 <summary>
-<b>CancelAllOrdersAsync</b>
+<b>CancelAllOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallactive)  
 </summary>
 <p>
 
@@ -47,8 +49,6 @@ Task<WebCallResult<IEnumerable<BybitCanceledOrder>>> CancelAllOrdersAsync(string
 
 *Cancel all active orders for a symbol*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelallactive)  
-
 </p>
 </details>
 
@@ -56,7 +56,9 @@ Task<WebCallResult<IEnumerable<BybitCanceledOrder>>> CancelAllOrdersAsync(string
 
 <details>
 <summary>
-<b>CancelConditionalOrderAsync</b>
+<b>CancelConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelcond)  
 </summary>
 <p>
 
@@ -74,8 +76,6 @@ Task<WebCallResult<BybitStopOrderId>> CancelConditionalOrderAsync(string symbol,
 
 *Cancel a conditional order, either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelcond)  
-
 </p>
 </details>
 
@@ -83,7 +83,9 @@ Task<WebCallResult<BybitStopOrderId>> CancelConditionalOrderAsync(string symbol,
 
 <details>
 <summary>
-<b>CancelOrderAsync</b>
+<b>CancelOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelactive)  
 </summary>
 <p>
 
@@ -101,8 +103,6 @@ Task<WebCallResult<BybitOrder>> CancelOrderAsync(string symbol, [Optional] strin
 
 *Cancel an order, either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-cancelactive)  
-
 </p>
 </details>
 
@@ -110,7 +110,9 @@ Task<WebCallResult<BybitOrder>> CancelOrderAsync(string symbol, [Optional] strin
 
 <details>
 <summary>
-<b>GetConditionalOrdersAsync</b>
+<b>GetConditionalOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-getcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-getcond)  
 </summary>
 <p>
 
@@ -130,8 +132,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitConditionalOrder>>>> GetCond
 
 *Get a list of conditional orders*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-getcond](https://bybit-exchange.github.io/docs/inverse_futures/#t-getcond)  
-
 </p>
 </details>
 
@@ -139,7 +139,9 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitConditionalOrder>>>> GetCond
 
 <details>
 <summary>
-<b>GetOpenConditionalOrderRealTimeAsync</b>
+<b>GetOpenConditionalOrderRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond](https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond)  
 </summary>
 <p>
 
@@ -157,8 +159,6 @@ Task<WebCallResult<BybitConditionalOrder>> GetOpenConditionalOrderRealTimeAsync(
 
 *Get conditional order information. Either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond](https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond)  
-
 </p>
 </details>
 
@@ -166,7 +166,9 @@ Task<WebCallResult<BybitConditionalOrder>> GetOpenConditionalOrderRealTimeAsync(
 
 <details>
 <summary>
-<b>GetOpenConditionalOrdersRealTimeAsync</b>
+<b>GetOpenConditionalOrdersRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond](https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond)  
 </summary>
 <p>
 
@@ -182,8 +184,6 @@ Task<WebCallResult<IEnumerable<BybitConditionalOrder>>> GetOpenConditionalOrders
 
 *Get order information for up to 10 conditional orders*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond](https://bybit-exchange.github.io/docs/inverse_futures/#t-querycond)  
-
 </p>
 </details>
 
@@ -191,7 +191,9 @@ Task<WebCallResult<IEnumerable<BybitConditionalOrder>>> GetOpenConditionalOrders
 
 <details>
 <summary>
-<b>GetOpenOrderRealTimeAsync</b>
+<b>GetOpenOrderRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive)  
 </summary>
 <p>
 
@@ -209,8 +211,6 @@ Task<WebCallResult<BybitOrder>> GetOpenOrderRealTimeAsync(string symbol, [Option
 
 *Get order information. Either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive)  
-
 </p>
 </details>
 
@@ -218,7 +218,9 @@ Task<WebCallResult<BybitOrder>> GetOpenOrderRealTimeAsync(string symbol, [Option
 
 <details>
 <summary>
-<b>GetOpenOrdersRealTimeAsync</b>
+<b>GetOpenOrdersRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive)  
 </summary>
 <p>
 
@@ -234,8 +236,6 @@ Task<WebCallResult<IEnumerable<BybitOrder>>> GetOpenOrdersRealTimeAsync(string s
 
 *Get order information for up to 500 orders*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-queryactive)  
-
 </p>
 </details>
 
@@ -243,7 +243,9 @@ Task<WebCallResult<IEnumerable<BybitOrder>>> GetOpenOrdersRealTimeAsync(string s
 
 <details>
 <summary>
-<b>GetOrdersAsync</b>
+<b>GetOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-getactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-getactive)  
 </summary>
 <p>
 
@@ -263,8 +265,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitOrder>>>> GetOrdersAsync(str
 
 *Get orders*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-getactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-getactive)  
-
 </p>
 </details>
 
@@ -272,7 +272,9 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitOrder>>>> GetOrdersAsync(str
 
 <details>
 <summary>
-<b>GetUserTradesAsync</b>
+<b>GetUserTradesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-usertraderecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-usertraderecords)  
 </summary>
 <p>
 
@@ -292,8 +294,6 @@ Task<WebCallResult<IEnumerable<BybitUserTrade>>> GetUserTradesAsync(string symbo
 
 *Get executed user trades*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-usertraderecords](https://bybit-exchange.github.io/docs/inverse_futures/#t-usertraderecords)  
-
 </p>
 </details>
 
@@ -301,7 +301,9 @@ Task<WebCallResult<IEnumerable<BybitUserTrade>>> GetUserTradesAsync(string symbo
 
 <details>
 <summary>
-<b>ModifyConditionalOrderAsync</b>
+<b>ModifyConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-replacecond](https://bybit-exchange.github.io/docs/inverse_futures/#t-replacecond)  
 </summary>
 <p>
 
@@ -326,8 +328,6 @@ Task<WebCallResult<BybitStopOrderId>> ModifyConditionalOrderAsync(string symbol,
 
 *Change an exising order. Either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-replacecond](https://bybit-exchange.github.io/docs/inverse_futures/#t-replacecond)  
-
 </p>
 </details>
 
@@ -335,7 +335,9 @@ Task<WebCallResult<BybitStopOrderId>> ModifyConditionalOrderAsync(string symbol,
 
 <details>
 <summary>
-<b>ModifyOrderAsync</b>
+<b>ModifyOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-replaceactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-replaceactive)  
 </summary>
 <p>
 
@@ -359,8 +361,6 @@ Task<WebCallResult<BybitOrderId>> ModifyOrderAsync(string symbol, [Optional] str
 
 *Change an exising order. Either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-replaceactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-replaceactive)  
-
 </p>
 </details>
 
@@ -368,7 +368,9 @@ Task<WebCallResult<BybitOrderId>> ModifyOrderAsync(string symbol, [Optional] str
 
 <details>
 <summary>
-<b>PlaceConditionalOrderAsync</b>
+<b>PlaceConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-placecond](https://bybit-exchange.github.io/docs/inverse_futures/#t-placecond)  
 </summary>
 <p>
 
@@ -399,8 +401,6 @@ Task<WebCallResult<BybitConditionalOrder>> PlaceConditionalOrderAsync(string sym
 
 *Place a new conditional order*  
 
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-placecond](https://bybit-exchange.github.io/docs/inverse_futures/#t-placecond)  
-
 </p>
 </details>
 
@@ -408,7 +408,9 @@ Task<WebCallResult<BybitConditionalOrder>> PlaceConditionalOrderAsync(string sym
 
 <details>
 <summary>
-<b>PlaceOrderAsync</b>
+<b>PlaceOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse_futures/#t-placeactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-placeactive)  
 </summary>
 <p>
 
@@ -436,8 +438,6 @@ Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, O
 |`ct`|Cancellation token|
 
 *Place a new order*  
-
-[https://bybit-exchange.github.io/docs/inverse_futures/#t-placeactive](https://bybit-exchange.github.io/docs/inverse_futures/#t-placeactive)  
 
 </p>
 </details>

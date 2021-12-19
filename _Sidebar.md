@@ -1,116 +1,94 @@
-
 * [Home](https://github.com/JKorf/Bybit.Net/wiki/Home)  
+
+* [Usage](https://github.com/JKorf/Bybit.Net/wiki/Usage)  
 
 <details>
 <summary>
-Client details
+API documentation
 </summary>
-<p>
+<blockquote>
 
 
-* [IBybitClient](https://github.com/JKorf/Bybit.Net/wiki/IBybitClient)  
+[IBybitClient](https://github.com/JKorf/Bybit.Net/wiki/IBybitClient)  
 
-
-* [IBybitSocketClient](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClient)  
-
+[IBybitSocketClient](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClient)  
 <details>
 <summary>
 GeneralApi
 </summary>
-<p>
+<blockquote>
 
-* [IBybitClientGeneralApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApi)  
+[IBybitClientGeneralApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApi)  
 
-
-* [IBybitClientGeneralApiTransfer](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApiTransfer)  
-
-</p>
+[IBybitClientGeneralApiTransfer](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientGeneralApiTransfer)  
+</blockquote>
 </details>
 <details>
 <summary>
 InverseFuturesApi
 </summary>
-<p>
+<blockquote>
 
-* [IBybitClientInverseFuturesApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApi)  
+[IBybitClientInverseFuturesApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApi)  
 
+[IBybitClientInverseFuturesApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiAccount)  
 
-* [IBybitClientInverseFuturesApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiAccount)  
+[IBybitClientInverseFuturesApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiExchangeData)  
 
-
-* [IBybitClientInverseFuturesApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiExchangeData)  
-
-
-* [IBybitClientInverseFuturesApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiTrading)  
-
-</p>
+[IBybitClientInverseFuturesApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInverseFuturesApiTrading)  
+</blockquote>
 </details>
 <details>
 <summary>
 InversePerpetualApi
 </summary>
-<p>
+<blockquote>
 
-* [IBybitClientInversePerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApi)  
+[IBybitClientInversePerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApi)  
 
+[IBybitClientInversePerpetualApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiAccount)  
 
-* [IBybitClientInversePerpetualApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiAccount)  
+[IBybitClientInversePerpetualApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiExchangeData)  
 
+[IBybitClientInversePerpetualApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiTrading)  
 
-* [IBybitClientInversePerpetualApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiExchangeData)  
-
-
-* [IBybitClientInversePerpetualApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientInversePerpetualApiTrading)  
-
-
-* [IBybitSocketClientInversePerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientInversePerpetualStreams)  
-
-</p>
+[IBybitSocketClientInversePerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientInversePerpetualStreams)  
+</blockquote>
 </details>
 <details>
 <summary>
 SpotApi
 </summary>
-<p>
+<blockquote>
 
-* [IBybitClientSpotApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApi)  
+[IBybitClientSpotApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApi)  
 
+[IBybitClientSpotApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiAccount)  
 
-* [IBybitClientSpotApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiAccount)  
+[IBybitClientSpotApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiExchangeData)  
 
+[IBybitClientSpotApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiTrading)  
 
-* [IBybitClientSpotApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiExchangeData)  
-
-
-* [IBybitClientSpotApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientSpotApiTrading)  
-
-
-* [IBybitSocketClientSpotStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientSpotStreams)  
-
-</p>
+[IBybitSocketClientSpotStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientSpotStreams)  
+</blockquote>
 </details>
 <details>
 <summary>
 UsdPerpetualApi
 </summary>
-<p>
+<blockquote>
 
-* [IBybitClientUsdPerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApi)  
+[IBybitClientUsdPerpetualApi](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApi)  
 
+[IBybitClientUsdPerpetualApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiAccount)  
 
-* [IBybitClientUsdPerpetualApiAccount](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiAccount)  
+[IBybitClientUsdPerpetualApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiExchangeData)  
 
+[IBybitClientUsdPerpetualApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiTrading)  
 
-* [IBybitClientUsdPerpetualApiExchangeData](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiExchangeData)  
-
-
-* [IBybitClientUsdPerpetualApiTrading](https://github.com/JKorf/Bybit.Net/wiki/IBybitClientUsdPerpetualApiTrading)  
-
-
-* [IBybitSocketClientUsdPerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientUsdPerpetualStreams)  
-
-</p>
+[IBybitSocketClientUsdPerpetualStreams](https://github.com/JKorf/Bybit.Net/wiki/IBybitSocketClientUsdPerpetualStreams)  
+</blockquote>
 </details>
 
-</p>
+</blockquote>
 </details>

@@ -1,4 +1,4 @@
-### IBybitClientInversePerpetualApiAccount
+*[generated documentation]*  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 
@@ -6,32 +6,9 @@
 
 <details>
 <summary>
-<b>BybitBalance>>> GetBalancesAsync</b>
-</summary>
-<p>
+<b>ChangeMarginAsync</b>  
 
-```C#  
-Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
-```  
-
-|Parameter|Description|
-|---|---|
-|`asset`|Filter by asset|
-|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
-|`ct`|Cancellation token|
-
-*Get wallet balances*  
-
-[https://bybit-exchange.github.io/docs/inverse/#t-balance](https://bybit-exchange.github.io/docs/inverse/#t-balance)  
-
-</p>
-</details>
-
-***
-
-<details>
-<summary>
-<b>ChangeMarginAsync</b>
+[https://bybit-exchange.github.io/docs/inverse/#t-changemargin](https://bybit-exchange.github.io/docs/inverse/#t-changemargin)  
 </summary>
 <p>
 
@@ -49,8 +26,6 @@ Task<WebCallResult<decimal>> ChangeMarginAsync(string symbol, PositionMode mode,
 
 *Change margin*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-changemargin](https://bybit-exchange.github.io/docs/inverse/#t-changemargin)  
-
 </p>
 </details>
 
@@ -58,7 +33,9 @@ Task<WebCallResult<decimal>> ChangeMarginAsync(string symbol, PositionMode mode,
 
 <details>
 <summary>
-<b>GetApiKeyInfoAsync</b>
+<b>GetApiKeyInfoAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-key](https://bybit-exchange.github.io/docs/inverse/#t-key)  
 </summary>
 <p>
 
@@ -73,8 +50,6 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 *Get Api key info*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-key](https://bybit-exchange.github.io/docs/inverse/#t-key)  
-
 </p>
 </details>
 
@@ -82,7 +57,9 @@ Task<WebCallResult<IEnumerable<ByBitApiKeyInfo>>> GetApiKeyInfoAsync([Optional] 
 
 <details>
 <summary>
-<b>GetAssetExchangeHistoryAsync</b>
+<b>GetAssetExchangeHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/inverse/#t-assetexchangerecords)  
 </summary>
 <p>
 
@@ -100,7 +77,30 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 *Get asset exchange history*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-assetexchangerecords](https://bybit-exchange.github.io/docs/inverse/#t-assetexchangerecords)  
+</p>
+</details>
+
+***
+
+<details>
+<summary>
+<b>GetBalancesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-balance](https://bybit-exchange.github.io/docs/inverse/#t-balance)  
+</summary>
+<p>
+
+```C#  
+Task<WebCallResult<Dictionary<string, BybitBalance>>> GetBalancesAsync([Optional] string? asset, [Optional] long? receiveWindow, [Optional] CancellationToken ct);  
+```  
+
+|Parameter|Description|
+|---|---|
+|`asset`|Filter by asset|
+|`receiveWindow`|The receive window for which this request is active. When the request takes longer than this to complete the server will reject the request|
+|`ct`|Cancellation token|
+
+*Get wallet balances*  
 
 </p>
 </details>
@@ -109,7 +109,9 @@ Task<WebCallResult<IEnumerable<BybitExchangeHistoryEntry>>> GetAssetExchangeHist
 
 <details>
 <summary>
-<b>GetLastUserFundingFeeAsync</b>
+<b>GetLastUserFundingFeeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-mylastfundingfee](https://bybit-exchange.github.io/docs/inverse/#t-mylastfundingfee)  
 </summary>
 <p>
 
@@ -125,8 +127,6 @@ Task<WebCallResult<BybitFundingSettlement>> GetLastUserFundingFeeAsync(string sy
 
 *Get user last funding fee*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-mylastfundingfee](https://bybit-exchange.github.io/docs/inverse/#t-mylastfundingfee)  
-
 </p>
 </details>
 
@@ -134,7 +134,9 @@ Task<WebCallResult<BybitFundingSettlement>> GetLastUserFundingFeeAsync(string sy
 
 <details>
 <summary>
-<b>GetPositionsAsync</b>
+<b>GetPositionsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-myposition](https://bybit-exchange.github.io/docs/inverse/#t-myposition)  
 </summary>
 <p>
 
@@ -150,8 +152,6 @@ Task<WebCallResult<IEnumerable<BybitPosition>>> GetPositionsAsync([Optional] str
 
 *Get user positions*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-myposition](https://bybit-exchange.github.io/docs/inverse/#t-myposition)  
-
 </p>
 </details>
 
@@ -159,7 +159,9 @@ Task<WebCallResult<IEnumerable<BybitPosition>>> GetPositionsAsync([Optional] str
 
 <details>
 <summary>
-<b>GetPredictedUserFundingFeeAsync</b>
+<b>GetPredictedUserFundingFeeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-predictedfunding](https://bybit-exchange.github.io/docs/inverse/#t-predictedfunding)  
 </summary>
 <p>
 
@@ -175,8 +177,6 @@ Task<WebCallResult<BybitPredictedFunding>> GetPredictedUserFundingFeeAsync(strin
 
 *Get predicted next funding rate*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-predictedfunding](https://bybit-exchange.github.io/docs/inverse/#t-predictedfunding)  
-
 </p>
 </details>
 
@@ -184,7 +184,9 @@ Task<WebCallResult<BybitPredictedFunding>> GetPredictedUserFundingFeeAsync(strin
 
 <details>
 <summary>
-<b>GetProfitAndLossHistoryAsync</b>
+<b>GetProfitAndLossHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/inverse/#t-closedprofitandloss)  
 </summary>
 <p>
 
@@ -205,8 +207,6 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 *Get user's profit and loss records*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-closedprofitandloss](https://bybit-exchange.github.io/docs/inverse/#t-closedprofitandloss)  
-
 </p>
 </details>
 
@@ -214,7 +214,9 @@ Task<WebCallResult<BybitPage<IEnumerable<BybitPnlEntry>>>> GetProfitAndLossHisto
 
 <details>
 <summary>
-<b>GetRiskLimitAsync</b>
+<b>GetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-getrisklimit](https://bybit-exchange.github.io/docs/inverse/#t-getrisklimit)  
 </summary>
 <p>
 
@@ -230,8 +232,6 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync([Optional] st
 
 *Get position risk limit*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-getrisklimit](https://bybit-exchange.github.io/docs/inverse/#t-getrisklimit)  
-
 </p>
 </details>
 
@@ -239,7 +239,9 @@ Task<WebCallResult<IEnumerable<BybitRiskLimit>>> GetRiskLimitAsync([Optional] st
 
 <details>
 <summary>
-<b>GetWalletFundHistoryAsync</b>
+<b>GetWalletFundHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-walletrecords](https://bybit-exchange.github.io/docs/inverse/#t-walletrecords)  
 </summary>
 <p>
 
@@ -260,8 +262,6 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 *Get wallet fund endpoints*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-walletrecords](https://bybit-exchange.github.io/docs/inverse/#t-walletrecords)  
-
 </p>
 </details>
 
@@ -269,7 +269,9 @@ Task<WebCallResult<IEnumerable<BybitWalletFundRecord>>> GetWalletFundHistoryAsyn
 
 <details>
 <summary>
-<b>GetWithdrawalHistoryAsync</b>
+<b>GetWithdrawalHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-withdrawrecords](https://bybit-exchange.github.io/docs/inverse/#t-withdrawrecords)  
 </summary>
 <p>
 
@@ -290,8 +292,6 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 *Get withdrawal history*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-withdrawrecords](https://bybit-exchange.github.io/docs/inverse/#t-withdrawrecords)  
-
 </p>
 </details>
 
@@ -299,7 +299,9 @@ Task<WebCallResult<IEnumerable<BybitWithdrawal>>> GetWithdrawalHistoryAsync([Opt
 
 <details>
 <summary>
-<b>SetFullPartialPositionModeAsync</b>
+<b>SetFullPartialPositionModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-switchmode](https://bybit-exchange.github.io/docs/inverse/#t-switchmode)  
 </summary>
 <p>
 
@@ -316,8 +318,6 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 *Switch between full or partial Stop loss/Take profit mode*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-switchmode](https://bybit-exchange.github.io/docs/inverse/#t-switchmode)  
-
 </p>
 </details>
 
@@ -325,7 +325,9 @@ Task<WebCallResult<BybitTpSlMode>> SetFullPartialPositionModeAsync(string symbol
 
 <details>
 <summary>
-<b>SetIsolatedModeAsync</b>
+<b>SetIsolatedModeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-marginswitch](https://bybit-exchange.github.io/docs/inverse/#t-marginswitch)  
 </summary>
 <p>
 
@@ -344,8 +346,6 @@ Task<WebCallResult> SetIsolatedModeAsync(string symbol, bool isIsolated, decimal
 
 *Switch between cross and isolated mode.*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-marginswitch](https://bybit-exchange.github.io/docs/inverse/#t-marginswitch)  
-
 </p>
 </details>
 
@@ -353,7 +353,9 @@ Task<WebCallResult> SetIsolatedModeAsync(string symbol, bool isIsolated, decimal
 
 <details>
 <summary>
-<b>SetLeverageAsync</b>
+<b>SetLeverageAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-setleverage](https://bybit-exchange.github.io/docs/inverse/#t-setleverage)  
 </summary>
 <p>
 
@@ -371,8 +373,6 @@ Task<WebCallResult<int>> SetLeverageAsync(string symbol, int buyLeverage, int se
 
 *Set leverage*  
 
-[https://bybit-exchange.github.io/docs/inverse/#t-setleverage](https://bybit-exchange.github.io/docs/inverse/#t-setleverage)  
-
 </p>
 </details>
 
@@ -380,7 +380,9 @@ Task<WebCallResult<int>> SetLeverageAsync(string symbol, int buyLeverage, int se
 
 <details>
 <summary>
-<b>SetRiskLimitAsync</b>
+<b>SetRiskLimitAsync</b>  
+
+[https://bybit-exchange.github.io/docs/inverse/#t-setrisklimit](https://bybit-exchange.github.io/docs/inverse/#t-setrisklimit)  
 </summary>
 <p>
 
@@ -397,8 +399,6 @@ Task<WebCallResult<BybitRiskId>> SetRiskLimitAsync(string symbol, long riskId, [
 |`ct`|Cancellation token|
 
 *Set position risk*  
-
-[https://bybit-exchange.github.io/docs/inverse/#t-setrisklimit](https://bybit-exchange.github.io/docs/inverse/#t-setrisklimit)  
 
 </p>
 </details>

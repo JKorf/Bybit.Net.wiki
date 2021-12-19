@@ -1,4 +1,4 @@
-### IBybitClientUsdPerpetualApiTrading
+*[generated documentation]*  
 *Bybit trading endpoints, placing and mananging orders.*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>CancelAllConditionalOrdersAsync</b>
+<b>CancelAllConditionalOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-cancelallcond](https://bybit-exchange.github.io/docs/linear/#t-cancelallcond)  
 </summary>
 <p>
 
@@ -22,8 +24,6 @@ Task<WebCallResult<IEnumerable<string>>> CancelAllConditionalOrdersAsync(string 
 
 *Cancel all active conditional orders for a symbol*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-cancelallcond](https://bybit-exchange.github.io/docs/linear/#t-cancelallcond)  
-
 </p>
 </details>
 
@@ -31,7 +31,9 @@ Task<WebCallResult<IEnumerable<string>>> CancelAllConditionalOrdersAsync(string 
 
 <details>
 <summary>
-<b>CancelAllOrdersAsync</b>
+<b>CancelAllOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-cancelallactive](https://bybit-exchange.github.io/docs/linear/#t-cancelallactive)  
 </summary>
 <p>
 
@@ -47,8 +49,6 @@ Task<WebCallResult<IEnumerable<string>>> CancelAllOrdersAsync(string symbol, [Op
 
 *Cancel all active orders for a symbol*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-cancelallactive](https://bybit-exchange.github.io/docs/linear/#t-cancelallactive)  
-
 </p>
 </details>
 
@@ -56,7 +56,9 @@ Task<WebCallResult<IEnumerable<string>>> CancelAllOrdersAsync(string symbol, [Op
 
 <details>
 <summary>
-<b>CancelConditionalOrderAsync</b>
+<b>CancelConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-cancelcond](https://bybit-exchange.github.io/docs/linear/#t-cancelcond)  
 </summary>
 <p>
 
@@ -74,8 +76,6 @@ Task<WebCallResult<BybitStopOrderId>> CancelConditionalOrderAsync(string symbol,
 
 *Cancel a conditional order, either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-cancelcond](https://bybit-exchange.github.io/docs/linear/#t-cancelcond)  
-
 </p>
 </details>
 
@@ -83,7 +83,9 @@ Task<WebCallResult<BybitStopOrderId>> CancelConditionalOrderAsync(string symbol,
 
 <details>
 <summary>
-<b>CancelOrderAsync</b>
+<b>CancelOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-cancelactive](https://bybit-exchange.github.io/docs/linear/#t-cancelactive)  
 </summary>
 <p>
 
@@ -101,8 +103,6 @@ Task<WebCallResult<BybitOrderId>> CancelOrderAsync(string symbol, [Optional] str
 
 *Cancel an order, either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-cancelactive](https://bybit-exchange.github.io/docs/linear/#t-cancelactive)  
-
 </p>
 </details>
 
@@ -110,7 +110,9 @@ Task<WebCallResult<BybitOrderId>> CancelOrderAsync(string symbol, [Optional] str
 
 <details>
 <summary>
-<b>GetConditionalOrdersAsync</b>
+<b>GetConditionalOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-getcond](https://bybit-exchange.github.io/docs/linear/#t-getcond)  
 </summary>
 <p>
 
@@ -132,8 +134,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitConditionalOrderUsd>>>> GetC
 
 *Get a list of conditional orders*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-getcond](https://bybit-exchange.github.io/docs/linear/#t-getcond)  
-
 </p>
 </details>
 
@@ -141,7 +141,9 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitConditionalOrderUsd>>>> GetC
 
 <details>
 <summary>
-<b>GetOpenConditionalOrderRealTimeAsync</b>
+<b>GetOpenConditionalOrderRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-querycond](https://bybit-exchange.github.io/docs/linear/#t-querycond)  
 </summary>
 <p>
 
@@ -159,8 +161,6 @@ Task<WebCallResult<BybitConditionalOrderUsd>> GetOpenConditionalOrderRealTimeAsy
 
 *Get conditional order information. Either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-querycond](https://bybit-exchange.github.io/docs/linear/#t-querycond)  
-
 </p>
 </details>
 
@@ -168,7 +168,9 @@ Task<WebCallResult<BybitConditionalOrderUsd>> GetOpenConditionalOrderRealTimeAsy
 
 <details>
 <summary>
-<b>GetOpenConditionalOrdersRealTimeAsync</b>
+<b>GetOpenConditionalOrdersRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-querycond](https://bybit-exchange.github.io/docs/linear/#t-querycond)  
 </summary>
 <p>
 
@@ -184,8 +186,6 @@ Task<WebCallResult<IEnumerable<BybitConditionalOrder>>> GetOpenConditionalOrders
 
 *Get order information for up to 10 conditional orders*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-querycond](https://bybit-exchange.github.io/docs/linear/#t-querycond)  
-
 </p>
 </details>
 
@@ -193,7 +193,9 @@ Task<WebCallResult<IEnumerable<BybitConditionalOrder>>> GetOpenConditionalOrders
 
 <details>
 <summary>
-<b>GetOpenOrderRealTimeAsync</b>
+<b>GetOpenOrderRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-queryactive](https://bybit-exchange.github.io/docs/linear/#t-queryactive)  
 </summary>
 <p>
 
@@ -211,8 +213,6 @@ Task<WebCallResult<BybitOrder>> GetOpenOrderRealTimeAsync(string symbol, [Option
 
 *Get order information. Either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-queryactive](https://bybit-exchange.github.io/docs/linear/#t-queryactive)  
-
 </p>
 </details>
 
@@ -220,7 +220,9 @@ Task<WebCallResult<BybitOrder>> GetOpenOrderRealTimeAsync(string symbol, [Option
 
 <details>
 <summary>
-<b>GetOpenOrdersRealTimeAsync</b>
+<b>GetOpenOrdersRealTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-queryactive](https://bybit-exchange.github.io/docs/linear/#t-queryactive)  
 </summary>
 <p>
 
@@ -236,8 +238,6 @@ Task<WebCallResult<IEnumerable<BybitOrder>>> GetOpenOrdersRealTimeAsync(string s
 
 *Get order information for up to 500 orders*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-queryactive](https://bybit-exchange.github.io/docs/linear/#t-queryactive)  
-
 </p>
 </details>
 
@@ -245,7 +245,9 @@ Task<WebCallResult<IEnumerable<BybitOrder>>> GetOpenOrdersRealTimeAsync(string s
 
 <details>
 <summary>
-<b>GetOrdersAsync</b>
+<b>GetOrdersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-getactive](https://bybit-exchange.github.io/docs/linear/#t-getactive)  
 </summary>
 <p>
 
@@ -267,8 +269,6 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitOrder>>>> GetOrdersAsync(str
 
 *Get orders*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-getactive](https://bybit-exchange.github.io/docs/linear/#t-getactive)  
-
 </p>
 </details>
 
@@ -276,7 +276,9 @@ Task<WebCallResult<BybitCursorPage<IEnumerable<BybitOrder>>>> GetOrdersAsync(str
 
 <details>
 <summary>
-<b>GetUserTradesAsync</b>
+<b>GetUserTradesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-usertraderecords](https://bybit-exchange.github.io/docs/linear/#t-usertraderecords)  
 </summary>
 <p>
 
@@ -297,8 +299,6 @@ Task<WebCallResult<IEnumerable<BybitUserTrade>>> GetUserTradesAsync(string symbo
 
 *Get executed user trades*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-usertraderecords](https://bybit-exchange.github.io/docs/linear/#t-usertraderecords)  
-
 </p>
 </details>
 
@@ -306,7 +306,9 @@ Task<WebCallResult<IEnumerable<BybitUserTrade>>> GetUserTradesAsync(string symbo
 
 <details>
 <summary>
-<b>ModifyConditionalOrderAsync</b>
+<b>ModifyConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-replacecond](https://bybit-exchange.github.io/docs/linear/#t-replacecond)  
 </summary>
 <p>
 
@@ -331,8 +333,6 @@ Task<WebCallResult<BybitStopOrderId>> ModifyConditionalOrderAsync(string symbol,
 
 *Change an exising order. Either stopOrderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-replacecond](https://bybit-exchange.github.io/docs/linear/#t-replacecond)  
-
 </p>
 </details>
 
@@ -340,7 +340,9 @@ Task<WebCallResult<BybitStopOrderId>> ModifyConditionalOrderAsync(string symbol,
 
 <details>
 <summary>
-<b>ModifyOrderAsync</b>
+<b>ModifyOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-replaceactive](https://bybit-exchange.github.io/docs/linear/#t-replaceactive)  
 </summary>
 <p>
 
@@ -364,8 +366,6 @@ Task<WebCallResult<BybitOrderId>> ModifyOrderAsync(string symbol, [Optional] str
 
 *Change an exising order. Either orderId or clientOrderId should be provided*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-replaceactive](https://bybit-exchange.github.io/docs/linear/#t-replaceactive)  
-
 </p>
 </details>
 
@@ -373,7 +373,9 @@ Task<WebCallResult<BybitOrderId>> ModifyOrderAsync(string symbol, [Optional] str
 
 <details>
 <summary>
-<b>PlaceConditionalOrderAsync</b>
+<b>PlaceConditionalOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-placecond](https://bybit-exchange.github.io/docs/linear/#t-placecond)  
 </summary>
 <p>
 
@@ -404,8 +406,6 @@ Task<WebCallResult<BybitConditionalOrderUsd>> PlaceConditionalOrderAsync(string 
 
 *Place a new conditional order*  
 
-[https://bybit-exchange.github.io/docs/linear/#t-placecond](https://bybit-exchange.github.io/docs/linear/#t-placecond)  
-
 </p>
 </details>
 
@@ -413,7 +413,9 @@ Task<WebCallResult<BybitConditionalOrderUsd>> PlaceConditionalOrderAsync(string 
 
 <details>
 <summary>
-<b>PlaceOrderAsync</b>
+<b>PlaceOrderAsync</b>  
+
+[https://bybit-exchange.github.io/docs/linear/#t-placeactive](https://bybit-exchange.github.io/docs/linear/#t-placeactive)  
 </summary>
 <p>
 
@@ -440,8 +442,6 @@ Task<WebCallResult<BybitOrder>> PlaceOrderAsync(string symbol, OrderSide side, O
 |`ct`|Cancellation token|
 
 *Place a new order*  
-
-[https://bybit-exchange.github.io/docs/linear/#t-placeactive](https://bybit-exchange.github.io/docs/linear/#t-placeactive)  
 
 </p>
 </details>

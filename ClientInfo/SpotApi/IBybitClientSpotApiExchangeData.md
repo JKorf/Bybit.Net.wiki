@@ -1,4 +1,4 @@
-### IBybitClientSpotApiExchangeData
+*[generated documentation]*  
 *Bybit exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>GetBookPriceAsync</b>
+<b>GetBookPriceAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-bestbidask](https://bybit-exchange.github.io/docs/spot/#t-bestbidask)  
 </summary>
 <p>
 
@@ -22,8 +24,6 @@ Task<WebCallResult<BybitSpotBookPrice>> GetBookPriceAsync(string symbol, [Option
 
 *Get the best ask/bid price for a symbol*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-bestbidask](https://bybit-exchange.github.io/docs/spot/#t-bestbidask)  
-
 </p>
 </details>
 
@@ -31,7 +31,9 @@ Task<WebCallResult<BybitSpotBookPrice>> GetBookPriceAsync(string symbol, [Option
 
 <details>
 <summary>
-<b>GetBookPricesAsync</b>
+<b>GetBookPricesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-bestbidask](https://bybit-exchange.github.io/docs/spot/#t-bestbidask)  
 </summary>
 <p>
 
@@ -46,8 +48,6 @@ Task<WebCallResult<IEnumerable<BybitSpotBookPrice>>> GetBookPricesAsync([Optiona
 
 *Get the best ask/bid prices for all symbols*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-bestbidask](https://bybit-exchange.github.io/docs/spot/#t-bestbidask)  
-
 </p>
 </details>
 
@@ -55,7 +55,9 @@ Task<WebCallResult<IEnumerable<BybitSpotBookPrice>>> GetBookPricesAsync([Optiona
 
 <details>
 <summary>
-<b>GetKlinesAsync</b>
+<b>GetKlinesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-querykline](https://bybit-exchange.github.io/docs/spot/#t-querykline)  
 </summary>
 <p>
 
@@ -75,8 +77,6 @@ Task<WebCallResult<IEnumerable<BybitSpotKline>>> GetKlinesAsync(string symbol, K
 
 *Get price klines*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-querykline](https://bybit-exchange.github.io/docs/spot/#t-querykline)  
-
 </p>
 </details>
 
@@ -84,7 +84,9 @@ Task<WebCallResult<IEnumerable<BybitSpotKline>>> GetKlinesAsync(string symbol, K
 
 <details>
 <summary>
-<b>GetMergedOrderBookAsync</b>
+<b>GetMergedOrderBookAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-mergedorderbook](https://bybit-exchange.github.io/docs/spot/#t-mergedorderbook)  
 </summary>
 <p>
 
@@ -102,8 +104,6 @@ Task<WebCallResult<BybitSpotOrderBook>> GetMergedOrderBookAsync(string symbol, [
 
 *Get merged order book based on the scale*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-mergedorderbook](https://bybit-exchange.github.io/docs/spot/#t-mergedorderbook)  
-
 </p>
 </details>
 
@@ -111,7 +111,9 @@ Task<WebCallResult<BybitSpotOrderBook>> GetMergedOrderBookAsync(string symbol, [
 
 <details>
 <summary>
-<b>GetOrderBookAsync</b>
+<b>GetOrderBookAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-orderbook](https://bybit-exchange.github.io/docs/spot/#t-orderbook)  
 </summary>
 <p>
 
@@ -128,8 +130,6 @@ Task<WebCallResult<BybitSpotOrderBook>> GetOrderBookAsync(string symbol, [Option
 
 *Get the current order book for a symbol*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-orderbook](https://bybit-exchange.github.io/docs/spot/#t-orderbook)  
-
 </p>
 </details>
 
@@ -137,7 +137,9 @@ Task<WebCallResult<BybitSpotOrderBook>> GetOrderBookAsync(string symbol, [Option
 
 <details>
 <summary>
-<b>GetPriceAsync</b>
+<b>GetPriceAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice](https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice)  
 </summary>
 <p>
 
@@ -153,8 +155,6 @@ Task<WebCallResult<BybitSpotPrice>> GetPriceAsync(string symbol, [Optional] long
 
 *Get the last trade price of a symbol*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice](https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice)  
-
 </p>
 </details>
 
@@ -162,7 +162,9 @@ Task<WebCallResult<BybitSpotPrice>> GetPriceAsync(string symbol, [Optional] long
 
 <details>
 <summary>
-<b>GetPricesAsync</b>
+<b>GetPricesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice](https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice)  
 </summary>
 <p>
 
@@ -177,8 +179,6 @@ Task<WebCallResult<IEnumerable<BybitSpotPrice>>> GetPricesAsync([Optional] long?
 
 *Get the last trade price of all symbols*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice](https://bybit-exchange.github.io/docs/spot/#t-lasttradedprice)  
-
 </p>
 </details>
 
@@ -186,7 +186,9 @@ Task<WebCallResult<IEnumerable<BybitSpotPrice>>> GetPricesAsync([Optional] long?
 
 <details>
 <summary>
-<b>GetServerTimeAsync</b>
+<b>GetServerTimeAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-servertime](https://bybit-exchange.github.io/docs/spot/#t-servertime)  
 </summary>
 <p>
 
@@ -201,8 +203,6 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] long? receiveWindow,
 
 *Get the server time*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-servertime](https://bybit-exchange.github.io/docs/spot/#t-servertime)  
-
 </p>
 </details>
 
@@ -210,7 +210,9 @@ Task<WebCallResult<DateTime>> GetServerTimeAsync([Optional] long? receiveWindow,
 
 <details>
 <summary>
-<b>GetSymbolsAsync</b>
+<b>GetSymbolsAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-spot_querysymbol](https://bybit-exchange.github.io/docs/spot/#t-spot_querysymbol)  
 </summary>
 <p>
 
@@ -225,8 +227,6 @@ Task<WebCallResult<IEnumerable<BybitSpotSymbol>>> GetSymbolsAsync([Optional] lon
 
 *Get all supported symbols*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-spot_querysymbol](https://bybit-exchange.github.io/docs/spot/#t-spot_querysymbol)  
-
 </p>
 </details>
 
@@ -234,7 +234,9 @@ Task<WebCallResult<IEnumerable<BybitSpotSymbol>>> GetSymbolsAsync([Optional] lon
 
 <details>
 <summary>
-<b>GetTickerAsync</b>
+<b>GetTickerAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo](https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo)  
 </summary>
 <p>
 
@@ -250,8 +252,6 @@ Task<WebCallResult<BybitSpotTicker>> GetTickerAsync(string symbol, [Optional] lo
 
 *The ticker info for a symbol*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo](https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo)  
-
 </p>
 </details>
 
@@ -259,7 +259,9 @@ Task<WebCallResult<BybitSpotTicker>> GetTickerAsync(string symbol, [Optional] lo
 
 <details>
 <summary>
-<b>GetTickersAsync</b>
+<b>GetTickersAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo](https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo)  
 </summary>
 <p>
 
@@ -274,8 +276,6 @@ Task<WebCallResult<IEnumerable<BybitSpotTicker>>> GetTickersAsync([Optional] lon
 
 *The ticker info for all symbols*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo](https://bybit-exchange.github.io/docs/spot/#t-spot_latestsymbolinfo)  
-
 </p>
 </details>
 
@@ -283,7 +283,9 @@ Task<WebCallResult<IEnumerable<BybitSpotTicker>>> GetTickersAsync([Optional] lon
 
 <details>
 <summary>
-<b>GetTradeHistoryAsync</b>
+<b>GetTradeHistoryAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-publictradingrecords](https://bybit-exchange.github.io/docs/spot/#t-publictradingrecords)  
 </summary>
 <p>
 
@@ -299,8 +301,6 @@ Task<WebCallResult<IEnumerable<BybitSpotTrade>>> GetTradeHistoryAsync(string sym
 |`ct`|Cancellation token|
 
 *Get public trade history*  
-
-[https://bybit-exchange.github.io/docs/spot/#t-publictradingrecords](https://bybit-exchange.github.io/docs/spot/#t-publictradingrecords)  
 
 </p>
 </details>

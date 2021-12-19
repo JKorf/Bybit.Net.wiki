@@ -1,4 +1,4 @@
-### IBybitSocketClientSpotStreams
+*[generated documentation]*  
 *Bybit spot streams*
   
 
@@ -6,7 +6,9 @@
 
 <details>
 <summary>
-<b>SubscribeToAccountUpdatesAsync</b>
+<b>SubscribeToAccountUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-privatetopics](https://bybit-exchange.github.io/docs/spot/#t-privatetopics)  
 </summary>
 <p>
 
@@ -23,8 +25,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToAccountUpdatesAsync(Action<DataE
 
 *Subscribe to account data updates*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-privatetopics](https://bybit-exchange.github.io/docs/spot/#t-privatetopics)  
-
 </p>
 </details>
 
@@ -32,7 +32,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToAccountUpdatesAsync(Action<DataE
 
 <details>
 <summary>
-<b>SubscribeToBookPriceUpdatesAsync</b>
+<b>SubscribeToBookPriceUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-websocketv2bookticker](https://bybit-exchange.github.io/docs/spot/#t-websocketv2bookticker)  
 </summary>
 <p>
 
@@ -48,8 +50,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToBookPriceUpdatesAsync(string sym
 
 *Subscribe to book price updates*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-websocketv2bookticker](https://bybit-exchange.github.io/docs/spot/#t-websocketv2bookticker)  
-
 </p>
 </details>
 
@@ -57,7 +57,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToBookPriceUpdatesAsync(string sym
 
 <details>
 <summary>
-<b>SubscribeToKlineUpdatesAsync</b>
+<b>SubscribeToKlineUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-websocketv2kline](https://bybit-exchange.github.io/docs/spot/#t-websocketv2kline)  
 </summary>
 <p>
 
@@ -74,8 +76,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 *Subscribe to kline updates*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-websocketv2kline](https://bybit-exchange.github.io/docs/spot/#t-websocketv2kline)  
-
 </p>
 </details>
 
@@ -83,7 +83,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToKlineUpdatesAsync(string symbol,
 
 <details>
 <summary>
-<b>SubscribeToOrderBookUpdatesAsync</b>
+<b>SubscribeToOrderBookUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-websocketv2depth](https://bybit-exchange.github.io/docs/spot/#t-websocketv2depth)  
 </summary>
 <p>
 
@@ -99,8 +101,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 *Subscribe to order book updates*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-websocketv2depth](https://bybit-exchange.github.io/docs/spot/#t-websocketv2depth)  
-
 </p>
 </details>
 
@@ -108,7 +108,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToOrderBookUpdatesAsync(string sym
 
 <details>
 <summary>
-<b>SubscribeToTickerUpdatesAsync</b>
+<b>SubscribeToTickerUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-websocketv2realtimes](https://bybit-exchange.github.io/docs/spot/#t-websocketv2realtimes)  
 </summary>
 <p>
 
@@ -124,8 +126,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 *Subscribe to ticker updates*  
 
-[https://bybit-exchange.github.io/docs/spot/#t-websocketv2realtimes](https://bybit-exchange.github.io/docs/spot/#t-websocketv2realtimes)  
-
 </p>
 </details>
 
@@ -133,7 +133,9 @@ Task<CallResult<UpdateSubscription>> SubscribeToTickerUpdatesAsync(string symbol
 
 <details>
 <summary>
-<b>SubscribeToTradeUpdatesAsync</b>
+<b>SubscribeToTradeUpdatesAsync</b>  
+
+[https://bybit-exchange.github.io/docs/spot/#t-websocketv2trade](https://bybit-exchange.github.io/docs/spot/#t-websocketv2trade)  
 </summary>
 <p>
 
@@ -148,8 +150,6 @@ Task<CallResult<UpdateSubscription>> SubscribeToTradeUpdatesAsync(string symbol,
 |`ct`|Cancellation token for closing this subscription|
 
 *Subscribe to public trade updates*  
-
-[https://bybit-exchange.github.io/docs/spot/#t-websocketv2trade](https://bybit-exchange.github.io/docs/spot/#t-websocketv2trade)  
 
 </p>
 </details>
