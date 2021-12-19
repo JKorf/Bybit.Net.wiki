@@ -45,7 +45,7 @@ Make sure to read the [CryptoExchange.Net wiki](https://github.com/JKorf/CryptoE
 
 <Details>
 <Summary>
-**Spot API**
+<b>Spot API</b>
 
 </Summary>
 <BlockQuote>
