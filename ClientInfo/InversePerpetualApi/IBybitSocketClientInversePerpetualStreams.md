@@ -1,3 +1,5 @@
+### IBybitSocketClientInversePerpetualStreams
+`BybitClient > InversePerpetualApi > InversePerpetualStreams`  
 *[generated documentation]*  
 *Bybit inverse perpetual streams*
   

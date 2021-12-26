@@ -1,3 +1,5 @@
+### IBybitClientSpotApi
+`BybitClient > SpotApi `  
 *[generated documentation]*  
 *Bybit spot API endpoints*
   

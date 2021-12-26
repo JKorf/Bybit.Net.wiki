@@ -1,3 +1,5 @@
+### IBybitSocketClientSpotStreams
+`BybitClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
 *Bybit spot streams*
   

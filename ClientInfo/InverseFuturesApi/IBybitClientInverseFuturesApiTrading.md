@@ -1,3 +1,5 @@
+### IBybitClientInverseFuturesApiTrading
+`BybitClient > InverseFuturesApi > Trading`  
 *[generated documentation]*  
 *Bybit trading endpoints, placing and mananging orders.*
   

@@ -1,3 +1,5 @@
+### IBybitClientUsdPerpetualApiAccount
+`BybitClient > UsdPerpetualApi > Account`  
 *[generated documentation]*  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   

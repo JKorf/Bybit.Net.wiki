@@ -1,3 +1,5 @@
+### IBybitClientInverseFuturesApi
+`BybitClient > InverseFuturesApi `  
 *[generated documentation]*  
 *Bybit inverse futures API endpoints*
   
