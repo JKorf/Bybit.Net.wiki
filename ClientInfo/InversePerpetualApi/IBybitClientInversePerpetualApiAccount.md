@@ -1,6 +1,5 @@
-### IBybitClientInversePerpetualApiAccount
-`BybitClient > InversePerpetualApi > Account`  
 *[generated documentation]*  
+`BybitClient > InversePerpetualApi > Account`  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

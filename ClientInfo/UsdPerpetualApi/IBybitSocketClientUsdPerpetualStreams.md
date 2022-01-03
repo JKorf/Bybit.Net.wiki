@@ -1,6 +1,5 @@
-### IBybitSocketClientUsdPerpetualStreams
-`BybitClient > UsdPerpetualApi > UsdPerpetualStreams`  
 *[generated documentation]*  
+`BybitClient > UsdPerpetualApi > UsdPerpetualStreams`  
 *Bybit usd perpetual streams*
   
 

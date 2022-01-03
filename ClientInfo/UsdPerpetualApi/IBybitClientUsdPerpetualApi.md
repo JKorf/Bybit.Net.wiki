@@ -1,6 +1,5 @@
-### IBybitClientUsdPerpetualApi
-`BybitClient > UsdPerpetualApi `  
 *[generated documentation]*  
+`BybitClient > UsdPerpetualApi `  
 *Bybit USD perpetual API endpoints*
   
 ***

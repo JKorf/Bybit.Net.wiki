@@ -1,6 +1,5 @@
-### IBybitClientGeneralApi
-`BybitClient > GeneralApi `  
 *[generated documentation]*  
+`BybitClient > GeneralApi `  
 *Bybit general API endpoints*
   
 ***

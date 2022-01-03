@@ -1,6 +1,5 @@
-### IBybitClientGeneralApiTransfer
-`BybitClient > GeneralApi > Transfer`  
 *[generated documentation]*  
+`BybitClient > GeneralApi > Transfer`  
 *Bybit asset transfer endpoints*
   
 

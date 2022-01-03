@@ -1,6 +1,5 @@
-### IBybitClientInversePerpetualApiTrading
-`BybitClient > InversePerpetualApi > Trading`  
 *[generated documentation]*  
+`BybitClient > InversePerpetualApi > Trading`  
 *Bybit trading endpoints, placing and mananging orders.*
   
 

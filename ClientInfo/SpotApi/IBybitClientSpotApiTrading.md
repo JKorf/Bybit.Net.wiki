@@ -1,6 +1,5 @@
-### IBybitClientSpotApiTrading
-`BybitClient > SpotApi > Trading`  
 *[generated documentation]*  
+`BybitClient > SpotApi > Trading`  
 *Bybit trading endpoints, placing and mananging orders.*
   
 

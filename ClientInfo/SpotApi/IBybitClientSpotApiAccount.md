@@ -1,6 +1,5 @@
-### IBybitClientSpotApiAccount
-`BybitClient > SpotApi > Account`  
 *[generated documentation]*  
+`BybitClient > SpotApi > Account`  
 *Bybit account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

@@ -1,6 +1,5 @@
-### IBybitSocketClientSpotStreams
-`BybitClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
+`BybitClient > SpotApi > SpotStreams`  
 *Bybit spot streams*
   
 
